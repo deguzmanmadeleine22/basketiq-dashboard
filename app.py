@@ -134,7 +134,7 @@ def at_risk(customers, monthly, products, orders):
     display = table.copy()
     display['Risk of leaving (%)'] = display['Risk of leaving (%)'].map('{:.0f}%'.format)
     display['Expected spend, 90 days (£)'] = display['Expected spend, 90 days (£)'].map('£{:,.2f}'.format)
-    with st.container(height=480):
+    with st.container(height=480, border=False):
         st.table(display.set_index('Customer'))
 
     st.download_button('Download this list', table.to_csv(index=False).encode('utf-8-sig'),
