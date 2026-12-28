@@ -57,7 +57,10 @@ def load_data():
 
 def show(fig):
     fig.update_layout(xaxis_title=None, yaxis_title=None, legend_title=None,
+                      font_size=15, legend_font=dict(size=15, color='#4A1019'),
                       margin=dict(l=10, r=30, t=50, b=10))
+    fig.update_xaxes(tickfont=dict(size=15, color='#4A1019'))
+    fig.update_yaxes(tickfont=dict(size=15, color='#4A1019'))
     st.plotly_chart(fig, width='stretch')
 
 
@@ -151,7 +154,7 @@ def products_orders(customers, monthly, products, orders):
     top = (products.groupby(['StockCode', 'Product'], as_index=False)[['Units', 'Sales']].sum()
            .nlargest(10, measure).sort_values(measure))
     fig = px.bar(top, x=measure, y='Product', orientation='h', title='Top 10 products',
-                 color_discrete_sequence=[MAROON], text_auto=',.0f', font-weight: 700)
+                 color_discrete_sequence=[MAROON], text_auto=',.0f')
     show(fig)
 
     col1, col2 = st.columns(2)
