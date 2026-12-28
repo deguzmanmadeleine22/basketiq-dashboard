@@ -1,5 +1,6 @@
 [theme]
 base = "light"
+baseFontSize = 19
 primaryColor = "#781027"
 backgroundColor = "#FFF8E7"
 secondaryBackgroundColor = "#FFEDB3"
