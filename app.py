@@ -42,6 +42,7 @@ def overview(customers, monthly, products, orders):
     sales['Month'] = pd.to_datetime(sales['Month'])
     fig = px.line(sales, x='Month', y='LineTotal', markers=True, title='Sales by month',
                   color_discrete_sequence=[MAROON], labels={'LineTotal': 'Sales'})
+    fig.update_traces(line_width=4, marker_size=9)
     fig.update_yaxes(tickprefix='£', rangemode='tozero')
     show(fig)
     st.caption('December 2011 covers nine days only, so the drop at the end is not a real fall in sales. '
