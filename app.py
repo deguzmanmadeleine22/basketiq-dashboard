@@ -38,7 +38,7 @@ st.markdown('''
     opacity: 1;
 }
 [data-testid="stAlertContainer"] {
-    background-color: #F2D6D3 !important;
+    background-color: #F4AFA8 !important;
 }
 [data-testid="stAlertContainer"] * {
     color: #4A1019 !important;
