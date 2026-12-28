@@ -163,11 +163,13 @@ def at_risk(customers, monthly, products, orders):
     contact = risky.head(limit)
     covered = contact['ExpectedSpend'].sum()
     share = covered / risky['ExpectedSpend'].sum() * 100
-    st.markdown(f'**Contacting the top {limit:,} covers £{covered:,.0f}, or {share:.0f}% of the expected spend at risk.**')
-    extra = risky['ExpectedSpend'].iloc[limit:limit + 50]
-    if len(extra):
-        insight(f'Contacting {len(extra)} more would cover another £{extra.sum():,.0f}, or about '
-                f'£{extra.mean():,.0f} each. Stop adding customers when that is no longer worth the cost of contact.')
+      if limit == len(risky):
+        insight(f'This list covers every customer at risk, worth £{covered:,.0f} in expected spend.')
+    else:
+        extra = risky['ExpectedSpend'].iloc[limit:limit + 50]
+        insight(f'The top {limit:,} are only {limit / len(risky) * 100:.1f}% of customers at risk, but hold '
+                f'{share:.0f}% of the expected spend (£{covered:,.0f}). '
+                f'After them, the next {len(extra)} are worth about £{extra.mean():,.0f} each.')
 
     table = contact[['CustomerID', 'SegmentName', 'Country', 'Recency', 'ChurnRisk', 'ExpectedSpend']].copy()
     table['ChurnRisk'] = table['ChurnRisk'] * 100
