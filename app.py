@@ -151,7 +151,7 @@ def products_orders(customers, monthly, products, orders):
     top = (products.groupby(['StockCode', 'Product'], as_index=False)[['Units', 'Sales']].sum()
            .nlargest(10, measure).sort_values(measure))
     fig = px.bar(top, x=measure, y='Product', orientation='h', title='Top 10 products',
-                 color_discrete_sequence=[MAROON], text_auto=',.0f')
+                 color_discrete_sequence=[MAROON], text_auto=',.0f', font-weight: 700)
     show(fig)
 
     col1, col2 = st.columns(2)
