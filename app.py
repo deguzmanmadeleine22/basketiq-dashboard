@@ -163,7 +163,7 @@ def at_risk(customers, monthly, products, orders):
     contact = risky.head(limit)
     covered = contact['ExpectedSpend'].sum()
     share = covered / risky['ExpectedSpend'].sum() * 100
-      if limit == len(risky):
+    if limit == len(risky):
         insight(f'This list covers every customer at risk, worth £{covered:,.0f} in expected spend.')
     else:
         extra = risky['ExpectedSpend'].iloc[limit:limit + 50]
