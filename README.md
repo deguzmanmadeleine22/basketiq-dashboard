@@ -2,7 +2,7 @@
 
 An interactive dashboard for the managers of a UK online gift retailer. It shows how sales are going, who the customers are, and which customers to contact before they stop buying.
 
-**Open the dashboard:** ADD YOUR STREAMLIT LINK HERE
+**Open the dashboard:** https://basketiq-dashboard.streamlit.app/
 
 ## Pages
 
