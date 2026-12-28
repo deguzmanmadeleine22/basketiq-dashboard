@@ -18,13 +18,16 @@ st.set_page_config(page_title='BasketIQ Customer Dashboard', page_icon='🛍️'
 
 st.markdown(f'''
 <style>
-[data-testid="stMetric"] {{
-    background-color: {LIGHT_GOLD};
-    border: 3px solid {MAROON};
-}}
-[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] *,
-[data-testid="stMetricValue"], [data-testid="stMetricValue"] * {{
+[data-testid="stTable"] thead th, [data-testid="stTable"] thead th * {{
+    background-color: {MAROON};
+    color: #FFF7E6 !important;
     font-weight: 700;
+    opacity: 1;
+}}
+[data-testid="stTable"] tbody th, [data-testid="stTable"] tbody th * {{
+    color: {MAROON} !important;
+    font-weight: 700;
+    opacity: 1;
 }}
 </style>
 ''', unsafe_allow_html=True)
