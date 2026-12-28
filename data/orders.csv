@@ -1,0 +1,2263 @@
+Month,Day,Hour,Country,Orders
+2010-12,Friday,8,United Kingdom,1
+2010-12,Friday,9,Austria,1
+2010-12,Friday,9,France,1
+2010-12,Friday,9,Germany,2
+2010-12,Friday,9,United Kingdom,15
+2010-12,Friday,10,EIRE,1
+2010-12,Friday,10,France,1
+2010-12,Friday,10,Germany,1
+2010-12,Friday,10,Sweden,1
+2010-12,Friday,10,Switzerland,1
+2010-12,Friday,10,United Kingdom,22
+2010-12,Friday,11,Belgium,1
+2010-12,Friday,11,EIRE,2
+2010-12,Friday,11,Germany,2
+2010-12,Friday,11,Portugal,1
+2010-12,Friday,11,Spain,1
+2010-12,Friday,11,United Kingdom,26
+2010-12,Friday,12,EIRE,1
+2010-12,Friday,12,France,1
+2010-12,Friday,12,Germany,5
+2010-12,Friday,12,Spain,1
+2010-12,Friday,12,United Kingdom,24
+2010-12,Friday,13,France,1
+2010-12,Friday,13,Poland,1
+2010-12,Friday,13,Portugal,1
+2010-12,Friday,13,United Kingdom,22
+2010-12,Friday,14,Australia,1
+2010-12,Friday,14,EIRE,2
+2010-12,Friday,14,France,1
+2010-12,Friday,14,Germany,1
+2010-12,Friday,14,United Kingdom,21
+2010-12,Friday,15,Germany,1
+2010-12,Friday,15,Italy,1
+2010-12,Friday,15,Portugal,1
+2010-12,Friday,15,United Kingdom,19
+2010-12,Friday,16,Belgium,2
+2010-12,Friday,16,United Kingdom,9
+2010-12,Friday,17,United Kingdom,13
+2010-12,Friday,18,United Kingdom,1
+2010-12,Monday,8,United Kingdom,4
+2010-12,Monday,9,Spain,1
+2010-12,Monday,9,Switzerland,1
+2010-12,Monday,9,United Kingdom,15
+2010-12,Monday,10,Germany,1
+2010-12,Monday,10,Netherlands,1
+2010-12,Monday,10,Portugal,1
+2010-12,Monday,10,United Kingdom,28
+2010-12,Monday,11,Bahrain,1
+2010-12,Monday,11,France,1
+2010-12,Monday,11,United Kingdom,25
+2010-12,Monday,12,EIRE,1
+2010-12,Monday,12,United Kingdom,31
+2010-12,Monday,13,EIRE,2
+2010-12,Monday,13,United Kingdom,31
+2010-12,Monday,14,France,1
+2010-12,Monday,14,Germany,1
+2010-12,Monday,14,United Kingdom,23
+2010-12,Monday,15,Germany,1
+2010-12,Monday,15,United Kingdom,40
+2010-12,Monday,16,United Kingdom,16
+2010-12,Monday,17,United Kingdom,7
+2010-12,Sunday,10,United Kingdom,13
+2010-12,Sunday,11,France,1
+2010-12,Sunday,11,Japan,1
+2010-12,Sunday,11,United Kingdom,28
+2010-12,Sunday,12,Germany,1
+2010-12,Sunday,12,Lithuania,3
+2010-12,Sunday,12,United Kingdom,32
+2010-12,Sunday,13,United Kingdom,24
+2010-12,Sunday,14,EIRE,1
+2010-12,Sunday,14,Germany,3
+2010-12,Sunday,14,United Kingdom,16
+2010-12,Sunday,15,Germany,1
+2010-12,Sunday,15,Japan,1
+2010-12,Sunday,15,United Kingdom,22
+2010-12,Sunday,16,United Kingdom,8
+2010-12,Thursday,7,United Kingdom,2
+2010-12,Thursday,8,United Kingdom,12
+2010-12,Thursday,9,United Kingdom,27
+2010-12,Thursday,10,France,1
+2010-12,Thursday,10,Germany,2
+2010-12,Thursday,10,Japan,1
+2010-12,Thursday,10,Portugal,1
+2010-12,Thursday,10,United Kingdom,39
+2010-12,Thursday,11,Channel Islands,1
+2010-12,Thursday,11,France,2
+2010-12,Thursday,11,Germany,2
+2010-12,Thursday,11,United Kingdom,31
+2010-12,Thursday,12,Denmark,1
+2010-12,Thursday,12,EIRE,1
+2010-12,Thursday,12,France,1
+2010-12,Thursday,12,Germany,1
+2010-12,Thursday,12,United Kingdom,44
+2010-12,Thursday,13,United Kingdom,42
+2010-12,Thursday,14,EIRE,1
+2010-12,Thursday,14,France,1
+2010-12,Thursday,14,Spain,1
+2010-12,Thursday,14,United Kingdom,41
+2010-12,Thursday,15,United Kingdom,49
+2010-12,Thursday,16,EIRE,1
+2010-12,Thursday,16,United Kingdom,33
+2010-12,Thursday,17,United Kingdom,26
+2010-12,Thursday,18,Germany,1
+2010-12,Thursday,18,United Kingdom,16
+2010-12,Thursday,19,EIRE,1
+2010-12,Thursday,19,Finland,1
+2010-12,Thursday,19,United Kingdom,11
+2010-12,Thursday,20,United Kingdom,1
+2010-12,Tuesday,9,United Kingdom,13
+2010-12,Tuesday,10,Belgium,1
+2010-12,Tuesday,10,France,2
+2010-12,Tuesday,10,United Kingdom,21
+2010-12,Tuesday,11,France,1
+2010-12,Tuesday,11,United Kingdom,26
+2010-12,Tuesday,12,Cyprus,1
+2010-12,Tuesday,12,Germany,1
+2010-12,Tuesday,12,United Kingdom,23
+2010-12,Tuesday,13,EIRE,1
+2010-12,Tuesday,13,Sweden,1
+2010-12,Tuesday,13,United Kingdom,43
+2010-12,Tuesday,14,France,1
+2010-12,Tuesday,14,Iceland,1
+2010-12,Tuesday,14,United Kingdom,20
+2010-12,Tuesday,15,Italy,1
+2010-12,Tuesday,15,Netherlands,1
+2010-12,Tuesday,15,United Kingdom,51
+2010-12,Tuesday,16,United Kingdom,11
+2010-12,Tuesday,17,United Kingdom,5
+2010-12,Tuesday,18,United Kingdom,1
+2010-12,Wednesday,8,France,1
+2010-12,Wednesday,8,United Kingdom,8
+2010-12,Wednesday,9,Australia,1
+2010-12,Wednesday,9,Germany,1
+2010-12,Wednesday,9,United Kingdom,27
+2010-12,Wednesday,10,Australia,1
+2010-12,Wednesday,10,France,1
+2010-12,Wednesday,10,United Kingdom,36
+2010-12,Wednesday,11,Netherlands,1
+2010-12,Wednesday,11,United Kingdom,33
+2010-12,Wednesday,12,France,1
+2010-12,Wednesday,12,United Kingdom,56
+2010-12,Wednesday,13,Germany,1
+2010-12,Wednesday,13,Norway,1
+2010-12,Wednesday,13,Portugal,1
+2010-12,Wednesday,13,United Kingdom,44
+2010-12,Wednesday,14,Belgium,1
+2010-12,Wednesday,14,EIRE,2
+2010-12,Wednesday,14,Lithuania,1
+2010-12,Wednesday,14,United Kingdom,29
+2010-12,Wednesday,15,United Kingdom,39
+2010-12,Wednesday,16,France,1
+2010-12,Wednesday,16,Norway,1
+2010-12,Wednesday,16,United Kingdom,34
+2010-12,Wednesday,17,United Kingdom,10
+2011-01,Friday,8,United Kingdom,1
+2011-01,Friday,9,France,3
+2011-01,Friday,9,Germany,1
+2011-01,Friday,9,Italy,1
+2011-01,Friday,9,United Kingdom,13
+2011-01,Friday,10,France,2
+2011-01,Friday,10,Germany,3
+2011-01,Friday,10,Sweden,1
+2011-01,Friday,10,United Kingdom,24
+2011-01,Friday,11,Australia,1
+2011-01,Friday,11,Finland,1
+2011-01,Friday,11,Netherlands,1
+2011-01,Friday,11,United Kingdom,16
+2011-01,Friday,12,France,1
+2011-01,Friday,12,Germany,1
+2011-01,Friday,12,Netherlands,1
+2011-01,Friday,12,United Kingdom,22
+2011-01,Friday,13,France,2
+2011-01,Friday,13,United Kingdom,24
+2011-01,Friday,14,Australia,1
+2011-01,Friday,14,EIRE,1
+2011-01,Friday,14,Germany,1
+2011-01,Friday,14,Spain,1
+2011-01,Friday,14,United Kingdom,24
+2011-01,Friday,15,Germany,1
+2011-01,Friday,15,Switzerland,1
+2011-01,Friday,15,United Kingdom,16
+2011-01,Friday,16,United Kingdom,5
+2011-01,Friday,17,United Kingdom,8
+2011-01,Monday,8,United Kingdom,2
+2011-01,Monday,9,Australia,1
+2011-01,Monday,9,France,1
+2011-01,Monday,9,Germany,3
+2011-01,Monday,9,Israel,1
+2011-01,Monday,9,Spain,1
+2011-01,Monday,9,United Kingdom,16
+2011-01,Monday,10,Germany,2
+2011-01,Monday,10,Poland,1
+2011-01,Monday,10,United Kingdom,19
+2011-01,Monday,11,Australia,1
+2011-01,Monday,11,Germany,3
+2011-01,Monday,11,Greece,1
+2011-01,Monday,11,United Kingdom,26
+2011-01,Monday,12,Germany,1
+2011-01,Monday,12,United Kingdom,22
+2011-01,Monday,13,France,1
+2011-01,Monday,13,Germany,2
+2011-01,Monday,13,United Kingdom,23
+2011-01,Monday,14,EIRE,1
+2011-01,Monday,14,Hong Kong,1
+2011-01,Monday,14,Netherlands,1
+2011-01,Monday,14,United Kingdom,24
+2011-01,Monday,15,France,3
+2011-01,Monday,15,Spain,1
+2011-01,Monday,15,United Kingdom,24
+2011-01,Monday,16,United Kingdom,15
+2011-01,Monday,17,United Kingdom,7
+2011-01,Sunday,10,United Kingdom,15
+2011-01,Sunday,11,United Kingdom,21
+2011-01,Sunday,12,France,1
+2011-01,Sunday,12,Portugal,1
+2011-01,Sunday,12,United Kingdom,19
+2011-01,Sunday,13,United Kingdom,18
+2011-01,Sunday,14,United Kingdom,20
+2011-01,Sunday,15,France,1
+2011-01,Sunday,15,Portugal,1
+2011-01,Sunday,15,United Kingdom,19
+2011-01,Sunday,16,EIRE,1
+2011-01,Sunday,16,United Kingdom,7
+2011-01,Thursday,8,United Kingdom,2
+2011-01,Thursday,9,Channel Islands,1
+2011-01,Thursday,9,Netherlands,1
+2011-01,Thursday,9,United Kingdom,11
+2011-01,Thursday,10,EIRE,1
+2011-01,Thursday,10,France,1
+2011-01,Thursday,10,Lebanon,1
+2011-01,Thursday,10,United Kingdom,21
+2011-01,Thursday,11,Australia,1
+2011-01,Thursday,11,Spain,1
+2011-01,Thursday,11,United Kingdom,16
+2011-01,Thursday,12,Australia,2
+2011-01,Thursday,12,EIRE,1
+2011-01,Thursday,12,United Kingdom,28
+2011-01,Thursday,13,Belgium,1
+2011-01,Thursday,13,Germany,4
+2011-01,Thursday,13,United Kingdom,12
+2011-01,Thursday,14,France,1
+2011-01,Thursday,14,United Kingdom,24
+2011-01,Thursday,15,Italy,1
+2011-01,Thursday,15,United Kingdom,24
+2011-01,Thursday,16,France,1
+2011-01,Thursday,16,United Kingdom,13
+2011-01,Thursday,17,United Kingdom,7
+2011-01,Thursday,18,United Kingdom,6
+2011-01,Thursday,19,United Kingdom,2
+2011-01,Tuesday,7,France,1
+2011-01,Tuesday,8,United Kingdom,9
+2011-01,Tuesday,9,Australia,1
+2011-01,Tuesday,9,Belgium,1
+2011-01,Tuesday,9,Portugal,1
+2011-01,Tuesday,9,United Kingdom,11
+2011-01,Tuesday,10,EIRE,1
+2011-01,Tuesday,10,Finland,1
+2011-01,Tuesday,10,Germany,1
+2011-01,Tuesday,10,United Kingdom,22
+2011-01,Tuesday,11,France,1
+2011-01,Tuesday,11,Spain,1
+2011-01,Tuesday,11,United Kingdom,21
+2011-01,Tuesday,12,Germany,2
+2011-01,Tuesday,12,Spain,1
+2011-01,Tuesday,12,United Kingdom,31
+2011-01,Tuesday,13,France,1
+2011-01,Tuesday,13,Germany,1
+2011-01,Tuesday,13,Singapore,1
+2011-01,Tuesday,13,United Kingdom,30
+2011-01,Tuesday,14,Spain,1
+2011-01,Tuesday,14,Sweden,1
+2011-01,Tuesday,14,United Kingdom,23
+2011-01,Tuesday,15,France,1
+2011-01,Tuesday,15,Germany,1
+2011-01,Tuesday,15,United Kingdom,17
+2011-01,Tuesday,16,United Kingdom,12
+2011-01,Tuesday,17,United Kingdom,4
+2011-01,Wednesday,8,Germany,1
+2011-01,Wednesday,8,United Kingdom,1
+2011-01,Wednesday,9,Australia,1
+2011-01,Wednesday,9,France,1
+2011-01,Wednesday,9,Switzerland,1
+2011-01,Wednesday,9,United Kingdom,12
+2011-01,Wednesday,10,Portugal,1
+2011-01,Wednesday,10,United Kingdom,23
+2011-01,Wednesday,11,France,1
+2011-01,Wednesday,11,Germany,1
+2011-01,Wednesday,11,United Kingdom,23
+2011-01,Wednesday,12,Cyprus,1
+2011-01,Wednesday,12,EIRE,1
+2011-01,Wednesday,12,France,1
+2011-01,Wednesday,12,Germany,1
+2011-01,Wednesday,12,Netherlands,1
+2011-01,Wednesday,12,Switzerland,1
+2011-01,Wednesday,12,United Kingdom,30
+2011-01,Wednesday,13,Germany,1
+2011-01,Wednesday,13,Spain,1
+2011-01,Wednesday,13,United Kingdom,25
+2011-01,Wednesday,14,Belgium,1
+2011-01,Wednesday,14,France,2
+2011-01,Wednesday,14,Iceland,1
+2011-01,Wednesday,14,Italy,1
+2011-01,Wednesday,14,United Kingdom,16
+2011-01,Wednesday,15,France,1
+2011-01,Wednesday,15,United Kingdom,18
+2011-01,Wednesday,16,United Kingdom,15
+2011-01,Wednesday,17,United Kingdom,7
+2011-02,Friday,8,Germany,1
+2011-02,Friday,8,United Kingdom,8
+2011-02,Friday,9,Germany,1
+2011-02,Friday,9,United Kingdom,13
+2011-02,Friday,10,EIRE,1
+2011-02,Friday,10,France,1
+2011-02,Friday,10,Japan,1
+2011-02,Friday,10,Switzerland,2
+2011-02,Friday,10,United Kingdom,23
+2011-02,Friday,11,EIRE,1
+2011-02,Friday,11,France,1
+2011-02,Friday,11,Germany,1
+2011-02,Friday,11,United Kingdom,30
+2011-02,Friday,12,Belgium,1
+2011-02,Friday,12,Germany,1
+2011-02,Friday,12,Italy,1
+2011-02,Friday,12,United Kingdom,21
+2011-02,Friday,13,Belgium,1
+2011-02,Friday,13,Poland,1
+2011-02,Friday,13,United Kingdom,23
+2011-02,Friday,14,United Kingdom,23
+2011-02,Friday,15,France,1
+2011-02,Friday,15,United Kingdom,17
+2011-02,Friday,16,Switzerland,1
+2011-02,Friday,16,United Kingdom,4
+2011-02,Friday,17,United Kingdom,5
+2011-02,Monday,8,Czech Republic,1
+2011-02,Monday,8,EIRE,2
+2011-02,Monday,8,France,1
+2011-02,Monday,8,United Kingdom,1
+2011-02,Monday,9,Belgium,1
+2011-02,Monday,9,EIRE,1
+2011-02,Monday,9,Spain,1
+2011-02,Monday,9,United Kingdom,19
+2011-02,Monday,10,Germany,2
+2011-02,Monday,10,Netherlands,2
+2011-02,Monday,10,Switzerland,1
+2011-02,Monday,10,United Kingdom,16
+2011-02,Monday,11,France,2
+2011-02,Monday,11,Portugal,1
+2011-02,Monday,11,United Kingdom,13
+2011-02,Monday,12,Belgium,1
+2011-02,Monday,12,EIRE,1
+2011-02,Monday,12,Germany,1
+2011-02,Monday,12,United Arab Emirates,1
+2011-02,Monday,12,United Kingdom,22
+2011-02,Monday,13,Australia,1
+2011-02,Monday,13,Cyprus,2
+2011-02,Monday,13,Germany,1
+2011-02,Monday,13,United Kingdom,22
+2011-02,Monday,14,Cyprus,1
+2011-02,Monday,14,France,3
+2011-02,Monday,14,United Kingdom,18
+2011-02,Monday,15,Australia,2
+2011-02,Monday,15,Portugal,1
+2011-02,Monday,15,United Kingdom,21
+2011-02,Monday,16,United Kingdom,8
+2011-02,Monday,17,United Kingdom,4
+2011-02,Monday,18,United Kingdom,2
+2011-02,Sunday,10,United Kingdom,12
+2011-02,Sunday,11,France,1
+2011-02,Sunday,11,United Kingdom,16
+2011-02,Sunday,12,United Kingdom,17
+2011-02,Sunday,13,United Kingdom,14
+2011-02,Sunday,14,Australia,1
+2011-02,Sunday,14,United Kingdom,16
+2011-02,Sunday,15,United Kingdom,11
+2011-02,Sunday,16,United Kingdom,2
+2011-02,Thursday,8,Belgium,1
+2011-02,Thursday,8,United Kingdom,3
+2011-02,Thursday,9,Germany,2
+2011-02,Thursday,9,United Kingdom,14
+2011-02,Thursday,10,Belgium,1
+2011-02,Thursday,10,France,1
+2011-02,Thursday,10,Germany,1
+2011-02,Thursday,10,Saudi Arabia,1
+2011-02,Thursday,10,Spain,1
+2011-02,Thursday,10,United Kingdom,21
+2011-02,Thursday,11,EIRE,1
+2011-02,Thursday,11,Finland,1
+2011-02,Thursday,11,Germany,1
+2011-02,Thursday,11,United Kingdom,20
+2011-02,Thursday,12,Germany,1
+2011-02,Thursday,12,United Kingdom,32
+2011-02,Thursday,13,Belgium,1
+2011-02,Thursday,13,EIRE,1
+2011-02,Thursday,13,Germany,2
+2011-02,Thursday,13,United Kingdom,17
+2011-02,Thursday,14,United Kingdom,27
+2011-02,Thursday,15,France,1
+2011-02,Thursday,15,United Kingdom,19
+2011-02,Thursday,16,United Kingdom,14
+2011-02,Thursday,17,United Kingdom,10
+2011-02,Thursday,18,Switzerland,1
+2011-02,Thursday,18,United Kingdom,6
+2011-02,Thursday,19,United Kingdom,7
+2011-02,Tuesday,8,EIRE,1
+2011-02,Tuesday,8,United Kingdom,4
+2011-02,Tuesday,9,Australia,1
+2011-02,Tuesday,9,Netherlands,1
+2011-02,Tuesday,9,United Kingdom,17
+2011-02,Tuesday,10,Germany,1
+2011-02,Tuesday,10,United Kingdom,28
+2011-02,Tuesday,11,Poland,1
+2011-02,Tuesday,11,United Kingdom,32
+2011-02,Tuesday,12,United Kingdom,33
+2011-02,Tuesday,13,Austria,1
+2011-02,Tuesday,13,France,1
+2011-02,Tuesday,13,Netherlands,1
+2011-02,Tuesday,13,United Kingdom,27
+2011-02,Tuesday,14,Channel Islands,1
+2011-02,Tuesday,14,EIRE,2
+2011-02,Tuesday,14,France,2
+2011-02,Tuesday,14,United Kingdom,19
+2011-02,Tuesday,15,Netherlands,1
+2011-02,Tuesday,15,Spain,1
+2011-02,Tuesday,15,Sweden,1
+2011-02,Tuesday,15,United Kingdom,23
+2011-02,Tuesday,16,United Kingdom,12
+2011-02,Tuesday,17,United Kingdom,7
+2011-02,Wednesday,7,United Kingdom,2
+2011-02,Wednesday,8,EIRE,1
+2011-02,Wednesday,8,United Kingdom,4
+2011-02,Wednesday,9,Cyprus,1
+2011-02,Wednesday,9,France,1
+2011-02,Wednesday,9,Germany,1
+2011-02,Wednesday,9,United Kingdom,16
+2011-02,Wednesday,10,France,1
+2011-02,Wednesday,10,Germany,1
+2011-02,Wednesday,10,Israel,1
+2011-02,Wednesday,10,United Kingdom,28
+2011-02,Wednesday,11,France,1
+2011-02,Wednesday,11,Japan,1
+2011-02,Wednesday,11,United Kingdom,26
+2011-02,Wednesday,12,Denmark,1
+2011-02,Wednesday,12,Norway,1
+2011-02,Wednesday,12,United Kingdom,38
+2011-02,Wednesday,13,Belgium,1
+2011-02,Wednesday,13,United Kingdom,29
+2011-02,Wednesday,14,Austria,1
+2011-02,Wednesday,14,EIRE,1
+2011-02,Wednesday,14,Spain,1
+2011-02,Wednesday,14,United Kingdom,20
+2011-02,Wednesday,15,France,1
+2011-02,Wednesday,15,Germany,1
+2011-02,Wednesday,15,United Kingdom,18
+2011-02,Wednesday,16,France,2
+2011-02,Wednesday,16,Norway,1
+2011-02,Wednesday,16,United Kingdom,11
+2011-02,Wednesday,17,United Kingdom,5
+2011-03,Friday,8,Germany,1
+2011-03,Friday,8,Greece,1
+2011-03,Friday,8,United Kingdom,10
+2011-03,Friday,9,EIRE,1
+2011-03,Friday,9,France,1
+2011-03,Friday,9,Germany,3
+2011-03,Friday,9,Spain,1
+2011-03,Friday,9,United Kingdom,14
+2011-03,Friday,10,France,1
+2011-03,Friday,10,Germany,1
+2011-03,Friday,10,United Kingdom,27
+2011-03,Friday,11,Germany,1
+2011-03,Friday,11,United Kingdom,21
+2011-03,Friday,12,EIRE,2
+2011-03,Friday,12,France,1
+2011-03,Friday,12,Japan,1
+2011-03,Friday,12,Netherlands,1
+2011-03,Friday,12,Spain,2
+2011-03,Friday,12,United Kingdom,37
+2011-03,Friday,13,United Kingdom,27
+2011-03,Friday,14,EIRE,1
+2011-03,Friday,14,Germany,3
+2011-03,Friday,14,Switzerland,1
+2011-03,Friday,14,United Kingdom,33
+2011-03,Friday,15,Italy,1
+2011-03,Friday,15,Netherlands,1
+2011-03,Friday,15,United Kingdom,13
+2011-03,Friday,16,United Kingdom,8
+2011-03,Friday,17,United Kingdom,3
+2011-03,Monday,7,EIRE,1
+2011-03,Monday,8,Belgium,1
+2011-03,Monday,8,Netherlands,1
+2011-03,Monday,8,United Kingdom,7
+2011-03,Monday,9,Germany,2
+2011-03,Monday,9,United Kingdom,18
+2011-03,Monday,10,France,1
+2011-03,Monday,10,Germany,1
+2011-03,Monday,10,United Kingdom,26
+2011-03,Monday,11,Belgium,1
+2011-03,Monday,11,France,1
+2011-03,Monday,11,Portugal,1
+2011-03,Monday,11,United Kingdom,23
+2011-03,Monday,12,EIRE,2
+2011-03,Monday,12,France,2
+2011-03,Monday,12,Italy,1
+2011-03,Monday,12,United Kingdom,33
+2011-03,Monday,13,Canada,1
+2011-03,Monday,13,Germany,2
+2011-03,Monday,13,Japan,1
+2011-03,Monday,13,Sweden,1
+2011-03,Monday,13,United Kingdom,26
+2011-03,Monday,14,Germany,1
+2011-03,Monday,14,United Kingdom,27
+2011-03,Monday,15,EIRE,1
+2011-03,Monday,15,United Kingdom,24
+2011-03,Monday,16,Spain,1
+2011-03,Monday,16,United Kingdom,12
+2011-03,Monday,17,United Kingdom,10
+2011-03,Sunday,10,United Kingdom,26
+2011-03,Sunday,11,EIRE,1
+2011-03,Sunday,11,United Kingdom,22
+2011-03,Sunday,12,United Kingdom,22
+2011-03,Sunday,13,Belgium,1
+2011-03,Sunday,13,France,1
+2011-03,Sunday,13,Germany,1
+2011-03,Sunday,13,United Kingdom,15
+2011-03,Sunday,14,France,1
+2011-03,Sunday,14,United Kingdom,19
+2011-03,Sunday,15,Finland,1
+2011-03,Sunday,15,France,1
+2011-03,Sunday,15,Germany,1
+2011-03,Sunday,15,United Kingdom,15
+2011-03,Sunday,16,United Kingdom,8
+2011-03,Thursday,7,Denmark,1
+2011-03,Thursday,7,United Kingdom,2
+2011-03,Thursday,8,United Kingdom,9
+2011-03,Thursday,9,Sweden,1
+2011-03,Thursday,9,United Kingdom,25
+2011-03,Thursday,10,Australia,1
+2011-03,Thursday,10,EIRE,1
+2011-03,Thursday,10,France,2
+2011-03,Thursday,10,Germany,1
+2011-03,Thursday,10,United Kingdom,29
+2011-03,Thursday,11,EIRE,3
+2011-03,Thursday,11,Sweden,1
+2011-03,Thursday,11,United Kingdom,20
+2011-03,Thursday,12,Cyprus,1
+2011-03,Thursday,12,France,2
+2011-03,Thursday,12,Germany,1
+2011-03,Thursday,12,Portugal,1
+2011-03,Thursday,12,United Kingdom,37
+2011-03,Thursday,13,Australia,1
+2011-03,Thursday,13,France,1
+2011-03,Thursday,13,Germany,2
+2011-03,Thursday,13,United Kingdom,36
+2011-03,Thursday,14,Belgium,3
+2011-03,Thursday,14,Channel Islands,1
+2011-03,Thursday,14,Germany,1
+2011-03,Thursday,14,United Kingdom,22
+2011-03,Thursday,15,EIRE,2
+2011-03,Thursday,15,Germany,1
+2011-03,Thursday,15,United Kingdom,21
+2011-03,Thursday,16,Austria,1
+2011-03,Thursday,16,EIRE,1
+2011-03,Thursday,16,Italy,1
+2011-03,Thursday,16,Norway,1
+2011-03,Thursday,16,United Kingdom,20
+2011-03,Thursday,17,Spain,1
+2011-03,Thursday,17,United Kingdom,8
+2011-03,Thursday,18,United Kingdom,23
+2011-03,Thursday,19,United Kingdom,12
+2011-03,Thursday,20,United Kingdom,2
+2011-03,Tuesday,8,United Kingdom,12
+2011-03,Tuesday,9,EIRE,1
+2011-03,Tuesday,9,Finland,2
+2011-03,Tuesday,9,United Kingdom,20
+2011-03,Tuesday,10,EIRE,1
+2011-03,Tuesday,10,France,1
+2011-03,Tuesday,10,United Kingdom,19
+2011-03,Tuesday,11,EIRE,1
+2011-03,Tuesday,11,France,1
+2011-03,Tuesday,11,Germany,1
+2011-03,Tuesday,11,Netherlands,2
+2011-03,Tuesday,11,United Kingdom,22
+2011-03,Tuesday,12,France,1
+2011-03,Tuesday,12,Germany,2
+2011-03,Tuesday,12,Netherlands,1
+2011-03,Tuesday,12,Portugal,1
+2011-03,Tuesday,12,United Kingdom,40
+2011-03,Tuesday,13,Germany,1
+2011-03,Tuesday,13,Poland,1
+2011-03,Tuesday,13,United Kingdom,39
+2011-03,Tuesday,14,Belgium,1
+2011-03,Tuesday,14,EIRE,2
+2011-03,Tuesday,14,Norway,1
+2011-03,Tuesday,14,United Kingdom,34
+2011-03,Tuesday,15,Germany,2
+2011-03,Tuesday,15,United Kingdom,33
+2011-03,Tuesday,16,France,1
+2011-03,Tuesday,16,Norway,1
+2011-03,Tuesday,16,Spain,1
+2011-03,Tuesday,16,United Kingdom,21
+2011-03,Tuesday,17,United Kingdom,7
+2011-03,Wednesday,8,Netherlands,1
+2011-03,Wednesday,8,United Kingdom,10
+2011-03,Wednesday,9,Belgium,1
+2011-03,Wednesday,9,Netherlands,1
+2011-03,Wednesday,9,Switzerland,1
+2011-03,Wednesday,9,United Kingdom,27
+2011-03,Wednesday,10,Portugal,1
+2011-03,Wednesday,10,United Kingdom,25
+2011-03,Wednesday,11,Channel Islands,2
+2011-03,Wednesday,11,United Kingdom,35
+2011-03,Wednesday,12,Austria,1
+2011-03,Wednesday,12,France,1
+2011-03,Wednesday,12,Germany,1
+2011-03,Wednesday,12,United Kingdom,48
+2011-03,Wednesday,13,France,2
+2011-03,Wednesday,13,Germany,1
+2011-03,Wednesday,13,Spain,1
+2011-03,Wednesday,13,United Kingdom,30
+2011-03,Wednesday,14,Belgium,1
+2011-03,Wednesday,14,France,2
+2011-03,Wednesday,14,Spain,1
+2011-03,Wednesday,14,United Kingdom,36
+2011-03,Wednesday,15,Australia,1
+2011-03,Wednesday,15,Finland,1
+2011-03,Wednesday,15,France,1
+2011-03,Wednesday,15,Switzerland,1
+2011-03,Wednesday,15,United Kingdom,28
+2011-03,Wednesday,16,Japan,1
+2011-03,Wednesday,16,United Kingdom,17
+2011-03,Wednesday,17,United Kingdom,7
+2011-04,Friday,7,United Kingdom,2
+2011-04,Friday,8,Finland,1
+2011-04,Friday,8,United Kingdom,11
+2011-04,Friday,9,Australia,1
+2011-04,Friday,9,France,1
+2011-04,Friday,9,Germany,1
+2011-04,Friday,9,United Kingdom,15
+2011-04,Friday,10,Brazil,1
+2011-04,Friday,10,Greece,1
+2011-04,Friday,10,Israel,1
+2011-04,Friday,10,United Kingdom,36
+2011-04,Friday,11,France,1
+2011-04,Friday,11,United Kingdom,27
+2011-04,Friday,12,Germany,1
+2011-04,Friday,12,Portugal,1
+2011-04,Friday,12,Sweden,1
+2011-04,Friday,12,United Kingdom,31
+2011-04,Friday,13,Germany,1
+2011-04,Friday,13,Switzerland,1
+2011-04,Friday,13,United Kingdom,19
+2011-04,Friday,14,Belgium,1
+2011-04,Friday,14,EIRE,1
+2011-04,Friday,14,United Kingdom,20
+2011-04,Friday,15,United Kingdom,13
+2011-04,Friday,16,United Kingdom,6
+2011-04,Friday,17,United Kingdom,5
+2011-04,Monday,8,EIRE,1
+2011-04,Monday,8,United Kingdom,4
+2011-04,Monday,9,Japan,1
+2011-04,Monday,9,United Kingdom,11
+2011-04,Monday,10,Finland,1
+2011-04,Monday,10,United Kingdom,20
+2011-04,Monday,11,France,1
+2011-04,Monday,11,Germany,1
+2011-04,Monday,11,United Kingdom,15
+2011-04,Monday,12,Belgium,1
+2011-04,Monday,12,EIRE,1
+2011-04,Monday,12,Germany,2
+2011-04,Monday,12,United Kingdom,32
+2011-04,Monday,13,EIRE,1
+2011-04,Monday,13,Germany,1
+2011-04,Monday,13,Spain,1
+2011-04,Monday,13,United Kingdom,28
+2011-04,Monday,13,Unspecified,1
+2011-04,Monday,14,United Kingdom,28
+2011-04,Monday,15,EIRE,1
+2011-04,Monday,15,United Kingdom,16
+2011-04,Monday,16,United Kingdom,15
+2011-04,Monday,17,United Kingdom,3
+2011-04,Sunday,10,EIRE,1
+2011-04,Sunday,10,United Kingdom,12
+2011-04,Sunday,11,France,1
+2011-04,Sunday,11,United Kingdom,23
+2011-04,Sunday,12,United Kingdom,14
+2011-04,Sunday,13,Belgium,1
+2011-04,Sunday,13,United Kingdom,14
+2011-04,Sunday,14,United Kingdom,9
+2011-04,Sunday,15,France,1
+2011-04,Sunday,15,United Kingdom,15
+2011-04,Sunday,16,United Kingdom,3
+2011-04,Thursday,7,United Kingdom,1
+2011-04,Thursday,8,France,1
+2011-04,Thursday,8,United Kingdom,12
+2011-04,Thursday,9,Belgium,1
+2011-04,Thursday,9,Germany,2
+2011-04,Thursday,9,Netherlands,1
+2011-04,Thursday,9,United Kingdom,13
+2011-04,Thursday,10,EIRE,1
+2011-04,Thursday,10,France,1
+2011-04,Thursday,10,Germany,1
+2011-04,Thursday,10,Iceland,1
+2011-04,Thursday,10,United Kingdom,30
+2011-04,Thursday,11,EIRE,1
+2011-04,Thursday,11,France,1
+2011-04,Thursday,11,Italy,1
+2011-04,Thursday,11,United Kingdom,24
+2011-04,Thursday,12,Belgium,1
+2011-04,Thursday,12,Switzerland,1
+2011-04,Thursday,12,United Kingdom,40
+2011-04,Thursday,13,France,1
+2011-04,Thursday,13,Germany,1
+2011-04,Thursday,13,Spain,2
+2011-04,Thursday,13,United Kingdom,36
+2011-04,Thursday,14,Finland,1
+2011-04,Thursday,14,France,1
+2011-04,Thursday,14,United Kingdom,24
+2011-04,Thursday,15,Germany,1
+2011-04,Thursday,15,United Kingdom,21
+2011-04,Thursday,16,Germany,3
+2011-04,Thursday,16,United Kingdom,22
+2011-04,Thursday,17,Germany,1
+2011-04,Thursday,17,United Kingdom,10
+2011-04,Thursday,18,Germany,1
+2011-04,Thursday,18,Switzerland,1
+2011-04,Thursday,18,United Kingdom,13
+2011-04,Thursday,19,United Kingdom,12
+2011-04,Tuesday,8,Poland,1
+2011-04,Tuesday,8,United Kingdom,7
+2011-04,Tuesday,9,Austria,1
+2011-04,Tuesday,9,Hong Kong,1
+2011-04,Tuesday,9,United Kingdom,22
+2011-04,Tuesday,10,European Community,1
+2011-04,Tuesday,10,Finland,1
+2011-04,Tuesday,10,Germany,1
+2011-04,Tuesday,10,Singapore,1
+2011-04,Tuesday,10,United Kingdom,28
+2011-04,Tuesday,11,Austria,1
+2011-04,Tuesday,11,Netherlands,2
+2011-04,Tuesday,11,United Kingdom,27
+2011-04,Tuesday,12,Belgium,1
+2011-04,Tuesday,12,Italy,1
+2011-04,Tuesday,12,United Kingdom,28
+2011-04,Tuesday,13,EIRE,1
+2011-04,Tuesday,13,Germany,1
+2011-04,Tuesday,13,Japan,1
+2011-04,Tuesday,13,United Kingdom,34
+2011-04,Tuesday,14,Germany,1
+2011-04,Tuesday,14,United Kingdom,23
+2011-04,Tuesday,15,France,1
+2011-04,Tuesday,15,United Kingdom,28
+2011-04,Tuesday,16,USA,1
+2011-04,Tuesday,16,United Kingdom,20
+2011-04,Tuesday,17,United Kingdom,7
+2011-04,Wednesday,8,United Kingdom,6
+2011-04,Wednesday,9,Channel Islands,1
+2011-04,Wednesday,9,France,1
+2011-04,Wednesday,9,Germany,1
+2011-04,Wednesday,9,United Kingdom,16
+2011-04,Wednesday,10,EIRE,1
+2011-04,Wednesday,10,Switzerland,1
+2011-04,Wednesday,10,United Kingdom,27
+2011-04,Wednesday,11,United Kingdom,33
+2011-04,Wednesday,12,Germany,1
+2011-04,Wednesday,12,United Kingdom,31
+2011-04,Wednesday,13,EIRE,1
+2011-04,Wednesday,13,Portugal,1
+2011-04,Wednesday,13,Sweden,1
+2011-04,Wednesday,13,United Kingdom,29
+2011-04,Wednesday,14,United Kingdom,39
+2011-04,Wednesday,15,United Kingdom,22
+2011-04,Wednesday,16,United Kingdom,7
+2011-04,Wednesday,17,United Kingdom,9
+2011-05,Friday,8,EIRE,1
+2011-05,Friday,8,Germany,2
+2011-05,Friday,8,Spain,1
+2011-05,Friday,8,United Kingdom,10
+2011-05,Friday,9,France,1
+2011-05,Friday,9,Japan,1
+2011-05,Friday,9,United Kingdom,18
+2011-05,Friday,10,EIRE,1
+2011-05,Friday,10,Germany,1
+2011-05,Friday,10,United Kingdom,48
+2011-05,Friday,11,France,1
+2011-05,Friday,11,United Kingdom,27
+2011-05,Friday,12,United Kingdom,27
+2011-05,Friday,13,Belgium,1
+2011-05,Friday,13,France,2
+2011-05,Friday,13,United Kingdom,39
+2011-05,Friday,14,Australia,1
+2011-05,Friday,14,Austria,1
+2011-05,Friday,14,Belgium,1
+2011-05,Friday,14,Hong Kong,1
+2011-05,Friday,14,Netherlands,1
+2011-05,Friday,14,United Kingdom,43
+2011-05,Friday,15,France,1
+2011-05,Friday,15,Germany,1
+2011-05,Friday,15,United Kingdom,23
+2011-05,Friday,16,United Kingdom,21
+2011-05,Friday,17,United Kingdom,5
+2011-05,Friday,19,United Kingdom,9
+2011-05,Friday,20,United Kingdom,1
+2011-05,Monday,8,EIRE,1
+2011-05,Monday,8,United Kingdom,5
+2011-05,Monday,9,Australia,1
+2011-05,Monday,9,Austria,1
+2011-05,Monday,9,EIRE,1
+2011-05,Monday,9,France,3
+2011-05,Monday,9,United Kingdom,21
+2011-05,Monday,10,Belgium,1
+2011-05,Monday,10,EIRE,1
+2011-05,Monday,10,Germany,1
+2011-05,Monday,10,Switzerland,1
+2011-05,Monday,10,United Kingdom,17
+2011-05,Monday,11,Belgium,2
+2011-05,Monday,11,Germany,1
+2011-05,Monday,11,United Kingdom,12
+2011-05,Monday,12,France,1
+2011-05,Monday,12,Germany,1
+2011-05,Monday,12,United Kingdom,35
+2011-05,Monday,13,Bahrain,1
+2011-05,Monday,13,EIRE,1
+2011-05,Monday,13,United Kingdom,23
+2011-05,Monday,14,EIRE,1
+2011-05,Monday,14,United Kingdom,24
+2011-05,Monday,15,France,1
+2011-05,Monday,15,Germany,2
+2011-05,Monday,15,United Kingdom,19
+2011-05,Monday,16,United Kingdom,22
+2011-05,Monday,17,United Kingdom,3
+2011-05,Sunday,10,United Kingdom,16
+2011-05,Sunday,11,EIRE,1
+2011-05,Sunday,11,United Kingdom,46
+2011-05,Sunday,12,Germany,1
+2011-05,Sunday,12,United Kingdom,42
+2011-05,Sunday,13,France,2
+2011-05,Sunday,13,Germany,1
+2011-05,Sunday,13,United Kingdom,21
+2011-05,Sunday,14,France,1
+2011-05,Sunday,14,Germany,2
+2011-05,Sunday,14,United Kingdom,29
+2011-05,Sunday,15,United Kingdom,27
+2011-05,Sunday,16,EIRE,1
+2011-05,Sunday,16,France,1
+2011-05,Sunday,16,United Kingdom,6
+2011-05,Thursday,7,United Kingdom,2
+2011-05,Thursday,8,Germany,3
+2011-05,Thursday,8,United Kingdom,16
+2011-05,Thursday,9,France,1
+2011-05,Thursday,9,Germany,7
+2011-05,Thursday,9,United Kingdom,22
+2011-05,Thursday,10,Belgium,1
+2011-05,Thursday,10,Germany,2
+2011-05,Thursday,10,Netherlands,3
+2011-05,Thursday,10,United Kingdom,38
+2011-05,Thursday,11,Channel Islands,1
+2011-05,Thursday,11,EIRE,3
+2011-05,Thursday,11,France,1
+2011-05,Thursday,11,United Kingdom,22
+2011-05,Thursday,12,Australia,1
+2011-05,Thursday,12,EIRE,1
+2011-05,Thursday,12,France,2
+2011-05,Thursday,12,Germany,2
+2011-05,Thursday,12,Spain,1
+2011-05,Thursday,12,Sweden,1
+2011-05,Thursday,12,United Kingdom,37
+2011-05,Thursday,13,United Kingdom,37
+2011-05,Thursday,13,Unspecified,1
+2011-05,Thursday,14,Belgium,1
+2011-05,Thursday,14,France,1
+2011-05,Thursday,14,Germany,1
+2011-05,Thursday,14,United Kingdom,27
+2011-05,Thursday,15,Germany,2
+2011-05,Thursday,15,Netherlands,1
+2011-05,Thursday,15,Poland,1
+2011-05,Thursday,15,United Kingdom,24
+2011-05,Thursday,16,United Kingdom,20
+2011-05,Thursday,17,Bahrain,1
+2011-05,Thursday,17,EIRE,2
+2011-05,Thursday,17,France,1
+2011-05,Thursday,17,Germany,1
+2011-05,Thursday,17,Switzerland,1
+2011-05,Thursday,17,United Kingdom,15
+2011-05,Thursday,18,United Kingdom,16
+2011-05,Thursday,19,Portugal,1
+2011-05,Thursday,19,United Kingdom,12
+2011-05,Thursday,20,United Kingdom,2
+2011-05,Tuesday,8,France,1
+2011-05,Tuesday,8,United Kingdom,16
+2011-05,Tuesday,9,France,4
+2011-05,Tuesday,9,Netherlands,1
+2011-05,Tuesday,9,United Kingdom,23
+2011-05,Tuesday,10,Belgium,2
+2011-05,Tuesday,10,EIRE,3
+2011-05,Tuesday,10,Germany,1
+2011-05,Tuesday,10,United Kingdom,46
+2011-05,Tuesday,11,United Kingdom,49
+2011-05,Tuesday,12,EIRE,2
+2011-05,Tuesday,12,France,3
+2011-05,Tuesday,12,United Kingdom,46
+2011-05,Tuesday,13,France,1
+2011-05,Tuesday,13,Germany,2
+2011-05,Tuesday,13,Spain,1
+2011-05,Tuesday,13,United Kingdom,37
+2011-05,Tuesday,14,Germany,1
+2011-05,Tuesday,14,Italy,1
+2011-05,Tuesday,14,Netherlands,1
+2011-05,Tuesday,14,United Kingdom,30
+2011-05,Tuesday,15,Australia,1
+2011-05,Tuesday,15,EIRE,1
+2011-05,Tuesday,15,Germany,1
+2011-05,Tuesday,15,Switzerland,1
+2011-05,Tuesday,15,United Kingdom,64
+2011-05,Tuesday,15,Unspecified,1
+2011-05,Tuesday,16,United Kingdom,14
+2011-05,Tuesday,17,United Kingdom,6
+2011-05,Wednesday,7,United Kingdom,1
+2011-05,Wednesday,8,Germany,2
+2011-05,Wednesday,8,United Kingdom,6
+2011-05,Wednesday,9,France,1
+2011-05,Wednesday,9,Sweden,1
+2011-05,Wednesday,9,United Kingdom,20
+2011-05,Wednesday,10,Canada,1
+2011-05,Wednesday,10,Denmark,1
+2011-05,Wednesday,10,France,2
+2011-05,Wednesday,10,United Kingdom,31
+2011-05,Wednesday,11,Germany,1
+2011-05,Wednesday,11,United Kingdom,40
+2011-05,Wednesday,12,France,3
+2011-05,Wednesday,12,Germany,1
+2011-05,Wednesday,12,Netherlands,1
+2011-05,Wednesday,12,Poland,1
+2011-05,Wednesday,12,Sweden,1
+2011-05,Wednesday,12,United Kingdom,45
+2011-05,Wednesday,13,EIRE,1
+2011-05,Wednesday,13,France,1
+2011-05,Wednesday,13,Netherlands,1
+2011-05,Wednesday,13,Poland,1
+2011-05,Wednesday,13,United Kingdom,26
+2011-05,Wednesday,14,Germany,1
+2011-05,Wednesday,14,Netherlands,2
+2011-05,Wednesday,14,United Kingdom,36
+2011-05,Wednesday,15,France,1
+2011-05,Wednesday,15,United Kingdom,26
+2011-05,Wednesday,16,Spain,1
+2011-05,Wednesday,16,United Kingdom,20
+2011-05,Wednesday,17,United Kingdom,7
+2011-06,Friday,7,Netherlands,1
+2011-06,Friday,8,United Kingdom,8
+2011-06,Friday,9,EIRE,1
+2011-06,Friday,9,United Kingdom,18
+2011-06,Friday,10,Belgium,1
+2011-06,Friday,10,France,1
+2011-06,Friday,10,Germany,2
+2011-06,Friday,10,Poland,1
+2011-06,Friday,10,United Kingdom,24
+2011-06,Friday,11,Spain,1
+2011-06,Friday,11,United Kingdom,21
+2011-06,Friday,12,Cyprus,1
+2011-06,Friday,12,Switzerland,1
+2011-06,Friday,12,United Kingdom,25
+2011-06,Friday,13,Channel Islands,1
+2011-06,Friday,13,EIRE,1
+2011-06,Friday,13,France,1
+2011-06,Friday,13,Switzerland,1
+2011-06,Friday,13,United Kingdom,21
+2011-06,Friday,14,Belgium,1
+2011-06,Friday,14,United Kingdom,22
+2011-06,Friday,15,EIRE,2
+2011-06,Friday,15,France,1
+2011-06,Friday,15,Germany,1
+2011-06,Friday,15,United Kingdom,21
+2011-06,Friday,16,United Kingdom,10
+2011-06,Friday,17,United Kingdom,6
+2011-06,Monday,7,United Kingdom,1
+2011-06,Monday,8,EIRE,2
+2011-06,Monday,8,United Kingdom,9
+2011-06,Monday,9,Canada,1
+2011-06,Monday,9,France,1
+2011-06,Monday,9,Netherlands,2
+2011-06,Monday,9,United Kingdom,23
+2011-06,Monday,10,EIRE,1
+2011-06,Monday,10,France,1
+2011-06,Monday,10,Germany,2
+2011-06,Monday,10,United Kingdom,22
+2011-06,Monday,11,France,2
+2011-06,Monday,11,United Kingdom,23
+2011-06,Monday,12,Denmark,1
+2011-06,Monday,12,France,1
+2011-06,Monday,12,United Kingdom,34
+2011-06,Monday,13,EIRE,1
+2011-06,Monday,13,Germany,1
+2011-06,Monday,13,Norway,2
+2011-06,Monday,13,United Kingdom,26
+2011-06,Monday,14,France,2
+2011-06,Monday,14,Germany,1
+2011-06,Monday,14,United Kingdom,26
+2011-06,Monday,15,Germany,1
+2011-06,Monday,15,United Kingdom,26
+2011-06,Monday,15,Unspecified,1
+2011-06,Monday,16,Spain,1
+2011-06,Monday,16,United Kingdom,15
+2011-06,Monday,17,United Kingdom,4
+2011-06,Sunday,9,United Kingdom,1
+2011-06,Sunday,10,France,1
+2011-06,Sunday,10,United Kingdom,20
+2011-06,Sunday,11,France,1
+2011-06,Sunday,11,Germany,2
+2011-06,Sunday,11,Netherlands,1
+2011-06,Sunday,11,United Kingdom,34
+2011-06,Sunday,12,European Community,1
+2011-06,Sunday,12,Switzerland,1
+2011-06,Sunday,12,United Kingdom,33
+2011-06,Sunday,13,France,2
+2011-06,Sunday,13,Germany,1
+2011-06,Sunday,13,Spain,1
+2011-06,Sunday,13,United Kingdom,34
+2011-06,Sunday,14,Spain,1
+2011-06,Sunday,14,United Kingdom,21
+2011-06,Sunday,15,Belgium,2
+2011-06,Sunday,15,France,1
+2011-06,Sunday,15,Germany,1
+2011-06,Sunday,15,Spain,2
+2011-06,Sunday,15,United Kingdom,23
+2011-06,Sunday,16,EIRE,1
+2011-06,Sunday,16,United Kingdom,7
+2011-06,Thursday,7,United Kingdom,1
+2011-06,Thursday,8,EIRE,1
+2011-06,Thursday,8,United Kingdom,3
+2011-06,Thursday,9,Germany,3
+2011-06,Thursday,9,United Kingdom,29
+2011-06,Thursday,10,Denmark,1
+2011-06,Thursday,10,EIRE,1
+2011-06,Thursday,10,Finland,1
+2011-06,Thursday,10,Germany,1
+2011-06,Thursday,10,Italy,1
+2011-06,Thursday,10,United Kingdom,30
+2011-06,Thursday,11,Spain,1
+2011-06,Thursday,11,United Kingdom,45
+2011-06,Thursday,12,Australia,2
+2011-06,Thursday,12,EIRE,1
+2011-06,Thursday,12,Sweden,1
+2011-06,Thursday,12,United Kingdom,37
+2011-06,Thursday,13,Belgium,2
+2011-06,Thursday,13,Denmark,1
+2011-06,Thursday,13,EIRE,2
+2011-06,Thursday,13,Iceland,1
+2011-06,Thursday,13,Poland,1
+2011-06,Thursday,13,United Kingdom,33
+2011-06,Thursday,14,Germany,2
+2011-06,Thursday,14,United Kingdom,36
+2011-06,Thursday,15,EIRE,1
+2011-06,Thursday,15,France,1
+2011-06,Thursday,15,Germany,2
+2011-06,Thursday,15,Netherlands,1
+2011-06,Thursday,15,Sweden,1
+2011-06,Thursday,15,United Kingdom,29
+2011-06,Thursday,16,Belgium,1
+2011-06,Thursday,16,Spain,1
+2011-06,Thursday,16,United Kingdom,26
+2011-06,Thursday,17,France,2
+2011-06,Thursday,17,Germany,2
+2011-06,Thursday,17,United Kingdom,24
+2011-06,Thursday,18,Sweden,1
+2011-06,Thursday,18,United Kingdom,12
+2011-06,Thursday,19,United Kingdom,19
+2011-06,Thursday,20,United Kingdom,2
+2011-06,Tuesday,7,United Kingdom,1
+2011-06,Tuesday,8,Netherlands,2
+2011-06,Tuesday,8,United Kingdom,9
+2011-06,Tuesday,9,Belgium,1
+2011-06,Tuesday,9,Netherlands,1
+2011-06,Tuesday,9,United Kingdom,14
+2011-06,Tuesday,10,Germany,1
+2011-06,Tuesday,10,United Kingdom,20
+2011-06,Tuesday,11,Netherlands,1
+2011-06,Tuesday,11,United Kingdom,39
+2011-06,Tuesday,12,EIRE,1
+2011-06,Tuesday,12,United Kingdom,31
+2011-06,Tuesday,13,France,1
+2011-06,Tuesday,13,Italy,1
+2011-06,Tuesday,13,United Kingdom,36
+2011-06,Tuesday,14,EIRE,1
+2011-06,Tuesday,14,France,1
+2011-06,Tuesday,14,Norway,1
+2011-06,Tuesday,14,Portugal,1
+2011-06,Tuesday,14,United Kingdom,25
+2011-06,Tuesday,15,United Kingdom,27
+2011-06,Tuesday,16,United Kingdom,16
+2011-06,Tuesday,17,United Kingdom,11
+2011-06,Wednesday,7,United Kingdom,2
+2011-06,Wednesday,8,Belgium,1
+2011-06,Wednesday,8,France,1
+2011-06,Wednesday,8,Malta,1
+2011-06,Wednesday,8,United Kingdom,9
+2011-06,Wednesday,9,Belgium,1
+2011-06,Wednesday,9,France,4
+2011-06,Wednesday,9,Malta,1
+2011-06,Wednesday,9,Netherlands,1
+2011-06,Wednesday,9,United Kingdom,8
+2011-06,Wednesday,10,EIRE,3
+2011-06,Wednesday,10,France,3
+2011-06,Wednesday,10,Germany,1
+2011-06,Wednesday,10,Hong Kong,1
+2011-06,Wednesday,10,Japan,1
+2011-06,Wednesday,10,Netherlands,1
+2011-06,Wednesday,10,Portugal,1
+2011-06,Wednesday,10,Switzerland,1
+2011-06,Wednesday,10,United Kingdom,25
+2011-06,Wednesday,11,EIRE,1
+2011-06,Wednesday,11,France,1
+2011-06,Wednesday,11,United Kingdom,22
+2011-06,Wednesday,12,EIRE,1
+2011-06,Wednesday,12,France,1
+2011-06,Wednesday,12,Portugal,1
+2011-06,Wednesday,12,United Kingdom,56
+2011-06,Wednesday,13,Australia,2
+2011-06,Wednesday,13,EIRE,1
+2011-06,Wednesday,13,United Kingdom,42
+2011-06,Wednesday,14,EIRE,3
+2011-06,Wednesday,14,France,1
+2011-06,Wednesday,14,United Kingdom,28
+2011-06,Wednesday,15,United Kingdom,46
+2011-06,Wednesday,16,Belgium,1
+2011-06,Wednesday,16,United Kingdom,19
+2011-06,Wednesday,17,United Kingdom,8
+2011-07,Friday,8,EIRE,1
+2011-07,Friday,8,Germany,1
+2011-07,Friday,8,Switzerland,1
+2011-07,Friday,8,United Kingdom,8
+2011-07,Friday,9,United Kingdom,17
+2011-07,Friday,10,EIRE,1
+2011-07,Friday,10,Poland,1
+2011-07,Friday,10,Switzerland,1
+2011-07,Friday,10,United Kingdom,29
+2011-07,Friday,11,EIRE,1
+2011-07,Friday,11,France,2
+2011-07,Friday,11,Germany,1
+2011-07,Friday,11,United Kingdom,32
+2011-07,Friday,12,France,3
+2011-07,Friday,12,United Kingdom,35
+2011-07,Friday,13,EIRE,1
+2011-07,Friday,13,France,1
+2011-07,Friday,13,Germany,3
+2011-07,Friday,13,Norway,1
+2011-07,Friday,13,United Kingdom,43
+2011-07,Friday,14,Germany,1
+2011-07,Friday,14,United Kingdom,23
+2011-07,Friday,15,United Kingdom,32
+2011-07,Friday,16,United Kingdom,13
+2011-07,Friday,16,Unspecified,1
+2011-07,Friday,17,United Kingdom,6
+2011-07,Monday,8,EIRE,1
+2011-07,Monday,8,United Kingdom,2
+2011-07,Monday,9,United Kingdom,12
+2011-07,Monday,10,Canada,1
+2011-07,Monday,10,EIRE,1
+2011-07,Monday,10,Germany,1
+2011-07,Monday,10,Spain,1
+2011-07,Monday,10,United Kingdom,26
+2011-07,Monday,11,Denmark,1
+2011-07,Monday,11,France,2
+2011-07,Monday,11,Singapore,1
+2011-07,Monday,11,United Kingdom,26
+2011-07,Monday,12,EIRE,3
+2011-07,Monday,12,France,1
+2011-07,Monday,12,Switzerland,1
+2011-07,Monday,12,United Kingdom,34
+2011-07,Monday,13,Germany,1
+2011-07,Monday,13,Spain,2
+2011-07,Monday,13,United Kingdom,28
+2011-07,Monday,14,France,1
+2011-07,Monday,14,Germany,1
+2011-07,Monday,14,Greece,1
+2011-07,Monday,14,United Kingdom,19
+2011-07,Monday,15,France,1
+2011-07,Monday,15,United Kingdom,28
+2011-07,Monday,16,United Kingdom,14
+2011-07,Monday,17,United Kingdom,7
+2011-07,Sunday,10,Germany,1
+2011-07,Sunday,10,United Kingdom,22
+2011-07,Sunday,11,EIRE,1
+2011-07,Sunday,11,France,1
+2011-07,Sunday,11,Germany,1
+2011-07,Sunday,11,United Kingdom,28
+2011-07,Sunday,12,Australia,1
+2011-07,Sunday,12,Switzerland,1
+2011-07,Sunday,12,United Kingdom,44
+2011-07,Sunday,13,United Kingdom,39
+2011-07,Sunday,14,France,1
+2011-07,Sunday,14,Japan,1
+2011-07,Sunday,14,Sweden,1
+2011-07,Sunday,14,United Kingdom,17
+2011-07,Sunday,15,EIRE,1
+2011-07,Sunday,15,Sweden,1
+2011-07,Sunday,15,Switzerland,1
+2011-07,Sunday,15,United Kingdom,28
+2011-07,Sunday,16,United Kingdom,10
+2011-07,Thursday,8,Finland,1
+2011-07,Thursday,8,United Kingdom,4
+2011-07,Thursday,9,United Kingdom,18
+2011-07,Thursday,9,Unspecified,1
+2011-07,Thursday,10,European Community,1
+2011-07,Thursday,10,Germany,1
+2011-07,Thursday,10,Israel,1
+2011-07,Thursday,10,Spain,2
+2011-07,Thursday,10,United Kingdom,28
+2011-07,Thursday,11,United Kingdom,24
+2011-07,Thursday,12,Belgium,1
+2011-07,Thursday,12,Germany,3
+2011-07,Thursday,12,United Kingdom,35
+2011-07,Thursday,13,Australia,1
+2011-07,Thursday,13,EIRE,1
+2011-07,Thursday,13,Germany,1
+2011-07,Thursday,13,United Kingdom,25
+2011-07,Thursday,14,Austria,1
+2011-07,Thursday,14,EIRE,2
+2011-07,Thursday,14,Germany,1
+2011-07,Thursday,14,United Kingdom,26
+2011-07,Thursday,15,EIRE,1
+2011-07,Thursday,15,Germany,1
+2011-07,Thursday,15,United Kingdom,32
+2011-07,Thursday,16,Belgium,1
+2011-07,Thursday,16,United Kingdom,26
+2011-07,Thursday,16,Unspecified,2
+2011-07,Thursday,17,EIRE,2
+2011-07,Thursday,17,Germany,1
+2011-07,Thursday,17,Spain,1
+2011-07,Thursday,17,United Kingdom,26
+2011-07,Thursday,18,EIRE,1
+2011-07,Thursday,18,United Kingdom,19
+2011-07,Thursday,19,EIRE,1
+2011-07,Thursday,19,United Kingdom,8
+2011-07,Thursday,20,United Kingdom,2
+2011-07,Tuesday,8,France,1
+2011-07,Tuesday,8,United Kingdom,1
+2011-07,Tuesday,9,EIRE,3
+2011-07,Tuesday,9,France,2
+2011-07,Tuesday,9,United Kingdom,25
+2011-07,Tuesday,10,Australia,3
+2011-07,Tuesday,10,Austria,1
+2011-07,Tuesday,10,Germany,1
+2011-07,Tuesday,10,United Kingdom,23
+2011-07,Tuesday,11,France,1
+2011-07,Tuesday,11,United Kingdom,26
+2011-07,Tuesday,12,EIRE,3
+2011-07,Tuesday,12,Finland,2
+2011-07,Tuesday,12,Germany,2
+2011-07,Tuesday,12,Italy,1
+2011-07,Tuesday,12,United Kingdom,37
+2011-07,Tuesday,13,Germany,3
+2011-07,Tuesday,13,United Kingdom,24
+2011-07,Tuesday,14,Germany,1
+2011-07,Tuesday,14,Switzerland,1
+2011-07,Tuesday,14,United Kingdom,23
+2011-07,Tuesday,15,France,1
+2011-07,Tuesday,15,Germany,1
+2011-07,Tuesday,15,United Kingdom,31
+2011-07,Tuesday,16,France,1
+2011-07,Tuesday,16,United Kingdom,14
+2011-07,Tuesday,17,United Kingdom,10
+2011-07,Wednesday,8,United Kingdom,4
+2011-07,Wednesday,9,Belgium,1
+2011-07,Wednesday,9,Japan,1
+2011-07,Wednesday,9,United Kingdom,14
+2011-07,Wednesday,10,Germany,1
+2011-07,Wednesday,10,Poland,1
+2011-07,Wednesday,10,Portugal,1
+2011-07,Wednesday,10,Spain,1
+2011-07,Wednesday,10,United Kingdom,28
+2011-07,Wednesday,11,Belgium,1
+2011-07,Wednesday,11,France,1
+2011-07,Wednesday,11,United Kingdom,32
+2011-07,Wednesday,12,Germany,1
+2011-07,Wednesday,12,Netherlands,1
+2011-07,Wednesday,12,Portugal,1
+2011-07,Wednesday,12,United Kingdom,36
+2011-07,Wednesday,13,EIRE,2
+2011-07,Wednesday,13,France,2
+2011-07,Wednesday,13,Germany,1
+2011-07,Wednesday,13,Portugal,1
+2011-07,Wednesday,13,Spain,1
+2011-07,Wednesday,13,United Kingdom,27
+2011-07,Wednesday,14,Belgium,1
+2011-07,Wednesday,14,Germany,1
+2011-07,Wednesday,14,Spain,1
+2011-07,Wednesday,14,Sweden,1
+2011-07,Wednesday,14,United Kingdom,17
+2011-07,Wednesday,15,Australia,2
+2011-07,Wednesday,15,United Kingdom,25
+2011-07,Wednesday,16,United Kingdom,16
+2011-07,Wednesday,17,United Kingdom,9
+2011-08,Friday,8,Finland,1
+2011-08,Friday,8,France,1
+2011-08,Friday,8,United Kingdom,3
+2011-08,Friday,9,EIRE,1
+2011-08,Friday,9,Norway,1
+2011-08,Friday,9,United Kingdom,13
+2011-08,Friday,10,Austria,1
+2011-08,Friday,10,EIRE,1
+2011-08,Friday,10,France,1
+2011-08,Friday,10,United Kingdom,14
+2011-08,Friday,11,Germany,2
+2011-08,Friday,11,Switzerland,1
+2011-08,Friday,11,United Kingdom,35
+2011-08,Friday,12,EIRE,1
+2011-08,Friday,12,France,1
+2011-08,Friday,12,Germany,1
+2011-08,Friday,12,Netherlands,1
+2011-08,Friday,12,United Kingdom,30
+2011-08,Friday,13,Belgium,1
+2011-08,Friday,13,Germany,1
+2011-08,Friday,13,Italy,1
+2011-08,Friday,13,United Kingdom,17
+2011-08,Friday,14,Australia,1
+2011-08,Friday,14,EIRE,2
+2011-08,Friday,14,Germany,1
+2011-08,Friday,14,Netherlands,2
+2011-08,Friday,14,United Kingdom,28
+2011-08,Friday,15,Belgium,2
+2011-08,Friday,15,France,2
+2011-08,Friday,15,Germany,1
+2011-08,Friday,15,United Kingdom,16
+2011-08,Friday,16,United Kingdom,15
+2011-08,Friday,17,EIRE,1
+2011-08,Friday,17,United Kingdom,4
+2011-08,Monday,8,United Kingdom,2
+2011-08,Monday,9,Malta,1
+2011-08,Monday,9,United Kingdom,12
+2011-08,Monday,10,Austria,1
+2011-08,Monday,10,Germany,3
+2011-08,Monday,10,Portugal,1
+2011-08,Monday,10,Sweden,1
+2011-08,Monday,10,United Kingdom,24
+2011-08,Monday,10,Unspecified,1
+2011-08,Monday,11,United Kingdom,25
+2011-08,Monday,12,France,1
+2011-08,Monday,12,Germany,1
+2011-08,Monday,12,United Kingdom,37
+2011-08,Monday,13,EIRE,1
+2011-08,Monday,13,Germany,1
+2011-08,Monday,13,United Kingdom,26
+2011-08,Monday,13,Unspecified,1
+2011-08,Monday,14,Channel Islands,1
+2011-08,Monday,14,EIRE,1
+2011-08,Monday,14,Malta,1
+2011-08,Monday,14,United Kingdom,22
+2011-08,Monday,15,Germany,1
+2011-08,Monday,15,United Kingdom,16
+2011-08,Monday,16,United Kingdom,9
+2011-08,Monday,17,United Kingdom,1
+2011-08,Sunday,10,France,1
+2011-08,Sunday,10,United Kingdom,16
+2011-08,Sunday,11,Channel Islands,1
+2011-08,Sunday,11,France,1
+2011-08,Sunday,11,Germany,1
+2011-08,Sunday,11,Spain,1
+2011-08,Sunday,11,United Kingdom,14
+2011-08,Sunday,12,United Kingdom,33
+2011-08,Sunday,13,EIRE,1
+2011-08,Sunday,13,Germany,1
+2011-08,Sunday,13,Spain,1
+2011-08,Sunday,13,United Kingdom,16
+2011-08,Sunday,14,France,1
+2011-08,Sunday,14,United Kingdom,15
+2011-08,Sunday,15,United Kingdom,25
+2011-08,Sunday,16,United Kingdom,3
+2011-08,Thursday,6,United Kingdom,1
+2011-08,Thursday,8,Australia,1
+2011-08,Thursday,8,Israel,1
+2011-08,Thursday,8,United Kingdom,6
+2011-08,Thursday,9,France,1
+2011-08,Thursday,9,Germany,1
+2011-08,Thursday,9,Spain,1
+2011-08,Thursday,9,United Kingdom,14
+2011-08,Thursday,10,Belgium,1
+2011-08,Thursday,10,EIRE,1
+2011-08,Thursday,10,Finland,1
+2011-08,Thursday,10,France,1
+2011-08,Thursday,10,Sweden,1
+2011-08,Thursday,10,United Kingdom,33
+2011-08,Thursday,11,Canada,1
+2011-08,Thursday,11,EIRE,1
+2011-08,Thursday,11,France,1
+2011-08,Thursday,11,Spain,1
+2011-08,Thursday,11,United Kingdom,18
+2011-08,Thursday,12,EIRE,1
+2011-08,Thursday,12,Finland,1
+2011-08,Thursday,12,France,1
+2011-08,Thursday,12,Germany,1
+2011-08,Thursday,12,Italy,1
+2011-08,Thursday,12,United Kingdom,33
+2011-08,Thursday,13,Belgium,1
+2011-08,Thursday,13,France,1
+2011-08,Thursday,13,United Kingdom,23
+2011-08,Thursday,14,EIRE,1
+2011-08,Thursday,14,Germany,1
+2011-08,Thursday,14,United Kingdom,30
+2011-08,Thursday,15,Belgium,1
+2011-08,Thursday,15,France,2
+2011-08,Thursday,15,Sweden,1
+2011-08,Thursday,15,United Kingdom,33
+2011-08,Thursday,16,Netherlands,1
+2011-08,Thursday,16,United Kingdom,22
+2011-08,Thursday,17,Germany,1
+2011-08,Thursday,17,Italy,1
+2011-08,Thursday,17,United Kingdom,26
+2011-08,Thursday,18,Belgium,1
+2011-08,Thursday,18,United Kingdom,11
+2011-08,Thursday,19,United Kingdom,8
+2011-08,Thursday,20,United Kingdom,2
+2011-08,Tuesday,8,Germany,1
+2011-08,Tuesday,8,Iceland,1
+2011-08,Tuesday,8,United Kingdom,6
+2011-08,Tuesday,9,Belgium,1
+2011-08,Tuesday,9,EIRE,1
+2011-08,Tuesday,9,France,1
+2011-08,Tuesday,9,Germany,2
+2011-08,Tuesday,9,Hong Kong,1
+2011-08,Tuesday,9,United Kingdom,14
+2011-08,Tuesday,10,Channel Islands,2
+2011-08,Tuesday,10,Germany,3
+2011-08,Tuesday,10,Switzerland,1
+2011-08,Tuesday,10,United Kingdom,30
+2011-08,Tuesday,11,Germany,1
+2011-08,Tuesday,11,United Kingdom,24
+2011-08,Tuesday,12,Channel Islands,1
+2011-08,Tuesday,12,France,1
+2011-08,Tuesday,12,Poland,1
+2011-08,Tuesday,12,United Kingdom,41
+2011-08,Tuesday,13,Netherlands,3
+2011-08,Tuesday,13,Sweden,1
+2011-08,Tuesday,13,United Kingdom,27
+2011-08,Tuesday,14,France,1
+2011-08,Tuesday,14,United Kingdom,24
+2011-08,Tuesday,15,EIRE,1
+2011-08,Tuesday,15,Spain,2
+2011-08,Tuesday,15,United Kingdom,19
+2011-08,Tuesday,16,United Kingdom,13
+2011-08,Tuesday,17,United Kingdom,12
+2011-08,Wednesday,8,Belgium,1
+2011-08,Wednesday,8,France,1
+2011-08,Wednesday,8,Norway,1
+2011-08,Wednesday,8,Spain,1
+2011-08,Wednesday,8,United Kingdom,3
+2011-08,Wednesday,9,Germany,2
+2011-08,Wednesday,9,Poland,1
+2011-08,Wednesday,9,United Kingdom,22
+2011-08,Wednesday,10,Denmark,1
+2011-08,Wednesday,10,France,1
+2011-08,Wednesday,10,Germany,1
+2011-08,Wednesday,10,Spain,1
+2011-08,Wednesday,10,United Kingdom,39
+2011-08,Wednesday,11,France,1
+2011-08,Wednesday,11,Switzerland,1
+2011-08,Wednesday,11,United Kingdom,20
+2011-08,Wednesday,12,EIRE,1
+2011-08,Wednesday,12,France,5
+2011-08,Wednesday,12,Germany,3
+2011-08,Wednesday,12,United Kingdom,38
+2011-08,Wednesday,13,EIRE,2
+2011-08,Wednesday,13,Germany,2
+2011-08,Wednesday,13,United Kingdom,38
+2011-08,Wednesday,14,Germany,2
+2011-08,Wednesday,14,Italy,1
+2011-08,Wednesday,14,United Kingdom,37
+2011-08,Wednesday,15,Germany,1
+2011-08,Wednesday,15,Spain,1
+2011-08,Wednesday,15,United Kingdom,30
+2011-08,Wednesday,16,Germany,1
+2011-08,Wednesday,16,United Kingdom,17
+2011-08,Wednesday,17,EIRE,1
+2011-08,Wednesday,17,United Kingdom,7
+2011-08,Wednesday,19,United Kingdom,2
+2011-08,Wednesday,20,United Kingdom,1
+2011-09,Friday,7,EIRE,1
+2011-09,Friday,8,France,1
+2011-09,Friday,8,United Kingdom,6
+2011-09,Friday,9,Belgium,1
+2011-09,Friday,9,France,1
+2011-09,Friday,9,Germany,3
+2011-09,Friday,9,Spain,1
+2011-09,Friday,9,Sweden,1
+2011-09,Friday,9,United Kingdom,33
+2011-09,Friday,10,Belgium,1
+2011-09,Friday,10,EIRE,1
+2011-09,Friday,10,France,1
+2011-09,Friday,10,Germany,3
+2011-09,Friday,10,United Kingdom,47
+2011-09,Friday,11,EIRE,1
+2011-09,Friday,11,France,1
+2011-09,Friday,11,Spain,1
+2011-09,Friday,11,Sweden,1
+2011-09,Friday,11,United Kingdom,26
+2011-09,Friday,12,Australia,1
+2011-09,Friday,12,EIRE,1
+2011-09,Friday,12,France,3
+2011-09,Friday,12,Germany,1
+2011-09,Friday,12,Israel,1
+2011-09,Friday,12,Netherlands,1
+2011-09,Friday,12,Portugal,1
+2011-09,Friday,12,United Kingdom,40
+2011-09,Friday,12,Unspecified,1
+2011-09,Friday,13,EIRE,1
+2011-09,Friday,13,France,3
+2011-09,Friday,13,Norway,1
+2011-09,Friday,13,United Kingdom,45
+2011-09,Friday,14,EIRE,1
+2011-09,Friday,14,Finland,1
+2011-09,Friday,14,Germany,1
+2011-09,Friday,14,United Kingdom,32
+2011-09,Friday,15,Germany,1
+2011-09,Friday,15,United Kingdom,35
+2011-09,Friday,16,United Kingdom,11
+2011-09,Friday,17,United Kingdom,8
+2011-09,Monday,7,United Kingdom,1
+2011-09,Monday,8,United Kingdom,2
+2011-09,Monday,9,Australia,1
+2011-09,Monday,9,Cyprus,1
+2011-09,Monday,9,France,1
+2011-09,Monday,9,United Kingdom,31
+2011-09,Monday,10,Belgium,1
+2011-09,Monday,10,Channel Islands,1
+2011-09,Monday,10,Denmark,1
+2011-09,Monday,10,EIRE,4
+2011-09,Monday,10,Poland,1
+2011-09,Monday,10,United Kingdom,20
+2011-09,Monday,11,Germany,1
+2011-09,Monday,11,Netherlands,2
+2011-09,Monday,11,Spain,1
+2011-09,Monday,11,United Kingdom,28
+2011-09,Monday,12,Channel Islands,1
+2011-09,Monday,12,EIRE,1
+2011-09,Monday,12,France,3
+2011-09,Monday,12,Germany,1
+2011-09,Monday,12,Poland,1
+2011-09,Monday,12,United Kingdom,35
+2011-09,Monday,13,France,1
+2011-09,Monday,13,Germany,1
+2011-09,Monday,13,Norway,1
+2011-09,Monday,13,United Kingdom,39
+2011-09,Monday,14,EIRE,1
+2011-09,Monday,14,Germany,1
+2011-09,Monday,14,United Kingdom,34
+2011-09,Monday,15,France,1
+2011-09,Monday,15,Germany,1
+2011-09,Monday,15,Spain,1
+2011-09,Monday,15,United Kingdom,32
+2011-09,Monday,16,United Kingdom,14
+2011-09,Monday,17,United Kingdom,4
+2011-09,Sunday,10,France,1
+2011-09,Sunday,10,United Kingdom,17
+2011-09,Sunday,11,Australia,1
+2011-09,Sunday,11,EIRE,1
+2011-09,Sunday,11,Germany,1
+2011-09,Sunday,11,United Kingdom,34
+2011-09,Sunday,12,France,1
+2011-09,Sunday,12,Germany,2
+2011-09,Sunday,12,United Kingdom,47
+2011-09,Sunday,13,Finland,1
+2011-09,Sunday,13,France,1
+2011-09,Sunday,13,Germany,3
+2011-09,Sunday,13,Spain,1
+2011-09,Sunday,13,United Kingdom,35
+2011-09,Sunday,14,France,1
+2011-09,Sunday,14,Germany,2
+2011-09,Sunday,14,United Kingdom,33
+2011-09,Sunday,15,Portugal,1
+2011-09,Sunday,15,United Kingdom,34
+2011-09,Sunday,16,United Kingdom,10
+2011-09,Thursday,8,United Kingdom,8
+2011-09,Thursday,9,EIRE,1
+2011-09,Thursday,9,Norway,1
+2011-09,Thursday,9,United Kingdom,27
+2011-09,Thursday,10,EIRE,3
+2011-09,Thursday,10,France,5
+2011-09,Thursday,10,Switzerland,1
+2011-09,Thursday,10,United Kingdom,37
+2011-09,Thursday,11,EIRE,1
+2011-09,Thursday,11,France,1
+2011-09,Thursday,11,Netherlands,3
+2011-09,Thursday,11,United Kingdom,35
+2011-09,Thursday,12,Denmark,1
+2011-09,Thursday,12,Norway,1
+2011-09,Thursday,12,United Kingdom,70
+2011-09,Thursday,13,Australia,2
+2011-09,Thursday,13,France,1
+2011-09,Thursday,13,Germany,1
+2011-09,Thursday,13,Spain,1
+2011-09,Thursday,13,United Kingdom,56
+2011-09,Thursday,14,France,1
+2011-09,Thursday,14,United Kingdom,42
+2011-09,Thursday,15,France,1
+2011-09,Thursday,15,Germany,3
+2011-09,Thursday,15,Switzerland,1
+2011-09,Thursday,15,United Kingdom,46
+2011-09,Thursday,16,Belgium,1
+2011-09,Thursday,16,EIRE,2
+2011-09,Thursday,16,France,3
+2011-09,Thursday,16,Germany,1
+2011-09,Thursday,16,United Kingdom,30
+2011-09,Thursday,17,Belgium,1
+2011-09,Thursday,17,EIRE,2
+2011-09,Thursday,17,France,1
+2011-09,Thursday,17,Germany,3
+2011-09,Thursday,17,Portugal,1
+2011-09,Thursday,17,United Arab Emirates,1
+2011-09,Thursday,17,United Kingdom,20
+2011-09,Thursday,18,Finland,1
+2011-09,Thursday,18,United Kingdom,18
+2011-09,Thursday,19,United Kingdom,9
+2011-09,Tuesday,8,United Kingdom,3
+2011-09,Tuesday,9,United Kingdom,30
+2011-09,Tuesday,10,EIRE,1
+2011-09,Tuesday,10,France,2
+2011-09,Tuesday,10,United Kingdom,36
+2011-09,Tuesday,11,EIRE,2
+2011-09,Tuesday,11,Germany,1
+2011-09,Tuesday,11,Netherlands,1
+2011-09,Tuesday,11,Sweden,1
+2011-09,Tuesday,11,United Kingdom,35
+2011-09,Tuesday,12,EIRE,2
+2011-09,Tuesday,12,France,1
+2011-09,Tuesday,12,United Kingdom,50
+2011-09,Tuesday,13,Germany,2
+2011-09,Tuesday,13,Italy,1
+2011-09,Tuesday,13,United Kingdom,31
+2011-09,Tuesday,14,Germany,3
+2011-09,Tuesday,14,Norway,1
+2011-09,Tuesday,14,United Kingdom,35
+2011-09,Tuesday,15,Finland,1
+2011-09,Tuesday,15,Germany,1
+2011-09,Tuesday,15,Spain,1
+2011-09,Tuesday,15,United Kingdom,22
+2011-09,Tuesday,16,United Kingdom,10
+2011-09,Tuesday,17,United Kingdom,4
+2011-09,Tuesday,18,United Kingdom,1
+2011-09,Wednesday,8,United Kingdom,6
+2011-09,Wednesday,9,Belgium,1
+2011-09,Wednesday,9,Denmark,1
+2011-09,Wednesday,9,EIRE,1
+2011-09,Wednesday,9,Japan,1
+2011-09,Wednesday,9,United Kingdom,24
+2011-09,Wednesday,10,EIRE,1
+2011-09,Wednesday,10,France,2
+2011-09,Wednesday,10,Germany,1
+2011-09,Wednesday,10,United Kingdom,30
+2011-09,Wednesday,11,France,1
+2011-09,Wednesday,11,Switzerland,1
+2011-09,Wednesday,11,United Kingdom,29
+2011-09,Wednesday,12,Belgium,1
+2011-09,Wednesday,12,EIRE,3
+2011-09,Wednesday,12,France,1
+2011-09,Wednesday,12,United Kingdom,36
+2011-09,Wednesday,13,EIRE,1
+2011-09,Wednesday,13,France,1
+2011-09,Wednesday,13,Germany,1
+2011-09,Wednesday,13,United Kingdom,32
+2011-09,Wednesday,14,Australia,2
+2011-09,Wednesday,14,EIRE,2
+2011-09,Wednesday,14,France,3
+2011-09,Wednesday,14,Germany,1
+2011-09,Wednesday,14,Norway,1
+2011-09,Wednesday,14,Spain,1
+2011-09,Wednesday,14,Switzerland,1
+2011-09,Wednesday,14,United Kingdom,27
+2011-09,Wednesday,15,Australia,1
+2011-09,Wednesday,15,EIRE,2
+2011-09,Wednesday,15,France,1
+2011-09,Wednesday,15,Germany,1
+2011-09,Wednesday,15,Switzerland,1
+2011-09,Wednesday,15,United Kingdom,38
+2011-09,Wednesday,16,EIRE,1
+2011-09,Wednesday,16,United Kingdom,20
+2011-09,Wednesday,17,United Kingdom,1
+2011-10,Friday,7,France,1
+2011-10,Friday,8,Cyprus,1
+2011-10,Friday,8,Denmark,1
+2011-10,Friday,8,EIRE,1
+2011-10,Friday,8,Hong Kong,1
+2011-10,Friday,8,Netherlands,1
+2011-10,Friday,8,Spain,1
+2011-10,Friday,8,United Kingdom,10
+2011-10,Friday,9,EIRE,1
+2011-10,Friday,9,Germany,2
+2011-10,Friday,9,United Kingdom,26
+2011-10,Friday,10,Belgium,2
+2011-10,Friday,10,Czech Republic,1
+2011-10,Friday,10,Denmark,1
+2011-10,Friday,10,EIRE,2
+2011-10,Friday,10,France,2
+2011-10,Friday,10,Germany,1
+2011-10,Friday,10,United Kingdom,31
+2011-10,Friday,11,Belgium,1
+2011-10,Friday,11,Germany,2
+2011-10,Friday,11,Norway,2
+2011-10,Friday,11,Portugal,1
+2011-10,Friday,11,United Kingdom,36
+2011-10,Friday,12,Channel Islands,2
+2011-10,Friday,12,Germany,1
+2011-10,Friday,12,USA,1
+2011-10,Friday,12,United Kingdom,42
+2011-10,Friday,13,France,1
+2011-10,Friday,13,Germany,1
+2011-10,Friday,13,United Kingdom,38
+2011-10,Friday,14,France,1
+2011-10,Friday,14,Germany,2
+2011-10,Friday,14,Netherlands,2
+2011-10,Friday,14,Singapore,1
+2011-10,Friday,14,Switzerland,2
+2011-10,Friday,14,United Kingdom,33
+2011-10,Friday,15,Germany,2
+2011-10,Friday,15,Netherlands,1
+2011-10,Friday,15,United Kingdom,20
+2011-10,Friday,16,United Kingdom,14
+2011-10,Friday,17,Spain,1
+2011-10,Friday,17,United Kingdom,5
+2011-10,Friday,18,France,1
+2011-10,Monday,8,Germany,1
+2011-10,Monday,8,United Kingdom,11
+2011-10,Monday,9,EIRE,1
+2011-10,Monday,9,Germany,1
+2011-10,Monday,9,United Kingdom,29
+2011-10,Monday,10,EIRE,2
+2011-10,Monday,10,France,3
+2011-10,Monday,10,Germany,4
+2011-10,Monday,10,Sweden,1
+2011-10,Monday,10,United Kingdom,39
+2011-10,Monday,11,EIRE,1
+2011-10,Monday,11,Germany,1
+2011-10,Monday,11,United Kingdom,38
+2011-10,Monday,12,EIRE,4
+2011-10,Monday,12,Iceland,1
+2011-10,Monday,12,Italy,2
+2011-10,Monday,12,Spain,1
+2011-10,Monday,12,United Kingdom,60
+2011-10,Monday,13,Belgium,1
+2011-10,Monday,13,EIRE,2
+2011-10,Monday,13,France,2
+2011-10,Monday,13,United Kingdom,57
+2011-10,Monday,14,Belgium,1
+2011-10,Monday,14,EIRE,1
+2011-10,Monday,14,Portugal,1
+2011-10,Monday,14,United Kingdom,53
+2011-10,Monday,15,Finland,1
+2011-10,Monday,15,Germany,2
+2011-10,Monday,15,United Kingdom,34
+2011-10,Monday,16,Belgium,1
+2011-10,Monday,16,USA,1
+2011-10,Monday,16,United Kingdom,26
+2011-10,Monday,17,EIRE,1
+2011-10,Monday,17,United Kingdom,13
+2011-10,Sunday,10,United Kingdom,20
+2011-10,Sunday,11,Sweden,1
+2011-10,Sunday,11,United Kingdom,34
+2011-10,Sunday,12,United Kingdom,53
+2011-10,Sunday,13,Italy,1
+2011-10,Sunday,13,Spain,1
+2011-10,Sunday,13,United Kingdom,37
+2011-10,Sunday,14,EIRE,1
+2011-10,Sunday,14,United Kingdom,31
+2011-10,Sunday,15,Belgium,1
+2011-10,Sunday,15,France,1
+2011-10,Sunday,15,United Kingdom,46
+2011-10,Sunday,16,United Kingdom,19
+2011-10,Thursday,8,France,1
+2011-10,Thursday,8,United Kingdom,9
+2011-10,Thursday,9,Australia,2
+2011-10,Thursday,9,EIRE,1
+2011-10,Thursday,9,France,1
+2011-10,Thursday,9,Germany,3
+2011-10,Thursday,9,Netherlands,2
+2011-10,Thursday,9,United Kingdom,19
+2011-10,Thursday,10,EIRE,1
+2011-10,Thursday,10,Finland,1
+2011-10,Thursday,10,France,2
+2011-10,Thursday,10,Italy,1
+2011-10,Thursday,10,United Kingdom,32
+2011-10,Thursday,11,Portugal,1
+2011-10,Thursday,11,United Kingdom,29
+2011-10,Thursday,12,Belgium,1
+2011-10,Thursday,12,Cyprus,1
+2011-10,Thursday,12,Germany,3
+2011-10,Thursday,12,Netherlands,6
+2011-10,Thursday,12,RSA,1
+2011-10,Thursday,12,United Kingdom,45
+2011-10,Thursday,13,EIRE,1
+2011-10,Thursday,13,Finland,1
+2011-10,Thursday,13,France,1
+2011-10,Thursday,13,Germany,1
+2011-10,Thursday,13,Norway,1
+2011-10,Thursday,13,Spain,1
+2011-10,Thursday,13,United Kingdom,47
+2011-10,Thursday,14,France,1
+2011-10,Thursday,14,Germany,4
+2011-10,Thursday,14,Portugal,2
+2011-10,Thursday,14,United Kingdom,52
+2011-10,Thursday,15,Germany,2
+2011-10,Thursday,15,Norway,1
+2011-10,Thursday,15,United Kingdom,37
+2011-10,Thursday,16,Germany,1
+2011-10,Thursday,16,United Kingdom,34
+2011-10,Thursday,17,France,1
+2011-10,Thursday,17,Germany,1
+2011-10,Thursday,17,United Kingdom,20
+2011-10,Thursday,18,United Kingdom,8
+2011-10,Thursday,19,United Kingdom,4
+2011-10,Thursday,20,United Kingdom,3
+2011-10,Tuesday,7,United Kingdom,2
+2011-10,Tuesday,8,Germany,2
+2011-10,Tuesday,8,United Kingdom,14
+2011-10,Tuesday,9,EIRE,1
+2011-10,Tuesday,9,France,1
+2011-10,Tuesday,9,Germany,1
+2011-10,Tuesday,9,Portugal,1
+2011-10,Tuesday,9,United Kingdom,30
+2011-10,Tuesday,10,EIRE,1
+2011-10,Tuesday,10,Germany,1
+2011-10,Tuesday,10,Switzerland,2
+2011-10,Tuesday,10,United Kingdom,31
+2011-10,Tuesday,11,United Kingdom,25
+2011-10,Tuesday,12,Germany,3
+2011-10,Tuesday,12,Hong Kong,1
+2011-10,Tuesday,12,Spain,1
+2011-10,Tuesday,12,United Kingdom,46
+2011-10,Tuesday,13,Belgium,1
+2011-10,Tuesday,13,Cyprus,1
+2011-10,Tuesday,13,EIRE,1
+2011-10,Tuesday,13,Italy,1
+2011-10,Tuesday,13,Portugal,1
+2011-10,Tuesday,13,United Kingdom,42
+2011-10,Tuesday,14,Belgium,1
+2011-10,Tuesday,14,Denmark,1
+2011-10,Tuesday,14,EIRE,2
+2011-10,Tuesday,14,Finland,1
+2011-10,Tuesday,14,France,1
+2011-10,Tuesday,14,Israel,2
+2011-10,Tuesday,14,Italy,1
+2011-10,Tuesday,14,Netherlands,1
+2011-10,Tuesday,14,United Kingdom,38
+2011-10,Tuesday,15,Austria,1
+2011-10,Tuesday,15,France,1
+2011-10,Tuesday,15,United Kingdom,35
+2011-10,Tuesday,16,United Kingdom,13
+2011-10,Tuesday,17,United Kingdom,11
+2011-10,Tuesday,18,United Kingdom,2
+2011-10,Wednesday,8,Channel Islands,3
+2011-10,Wednesday,8,EIRE,1
+2011-10,Wednesday,8,Germany,1
+2011-10,Wednesday,8,United Kingdom,4
+2011-10,Wednesday,9,EIRE,2
+2011-10,Wednesday,9,France,1
+2011-10,Wednesday,9,Germany,3
+2011-10,Wednesday,9,Japan,1
+2011-10,Wednesday,9,United Kingdom,22
+2011-10,Wednesday,10,EIRE,2
+2011-10,Wednesday,10,Germany,2
+2011-10,Wednesday,10,Switzerland,1
+2011-10,Wednesday,10,United Kingdom,38
+2011-10,Wednesday,11,Finland,1
+2011-10,Wednesday,11,France,1
+2011-10,Wednesday,11,Germany,3
+2011-10,Wednesday,11,United Kingdom,35
+2011-10,Wednesday,12,Australia,2
+2011-10,Wednesday,12,France,2
+2011-10,Wednesday,12,Germany,2
+2011-10,Wednesday,12,Norway,1
+2011-10,Wednesday,12,Switzerland,1
+2011-10,Wednesday,12,United Kingdom,58
+2011-10,Wednesday,13,Belgium,1
+2011-10,Wednesday,13,France,1
+2011-10,Wednesday,13,Japan,1
+2011-10,Wednesday,13,Netherlands,1
+2011-10,Wednesday,13,Spain,2
+2011-10,Wednesday,13,United Kingdom,50
+2011-10,Wednesday,14,Cyprus,1
+2011-10,Wednesday,14,EIRE,1
+2011-10,Wednesday,14,France,3
+2011-10,Wednesday,14,Germany,3
+2011-10,Wednesday,14,Portugal,1
+2011-10,Wednesday,14,Switzerland,1
+2011-10,Wednesday,14,United Kingdom,40
+2011-10,Wednesday,15,France,2
+2011-10,Wednesday,15,United Kingdom,37
+2011-10,Wednesday,16,France,1
+2011-10,Wednesday,16,United Kingdom,17
+2011-10,Wednesday,17,Finland,1
+2011-10,Wednesday,17,United Kingdom,5
+2011-11,Friday,7,United Kingdom,1
+2011-11,Friday,8,EIRE,1
+2011-11,Friday,8,Germany,3
+2011-11,Friday,8,Sweden,1
+2011-11,Friday,8,Switzerland,1
+2011-11,Friday,8,United Kingdom,14
+2011-11,Friday,9,Belgium,2
+2011-11,Friday,9,Finland,1
+2011-11,Friday,9,France,1
+2011-11,Friday,9,Switzerland,1
+2011-11,Friday,9,United Kingdom,32
+2011-11,Friday,10,EIRE,1
+2011-11,Friday,10,France,3
+2011-11,Friday,10,Germany,2
+2011-11,Friday,10,Poland,1
+2011-11,Friday,10,Portugal,1
+2011-11,Friday,10,United Kingdom,43
+2011-11,Friday,11,Australia,1
+2011-11,Friday,11,Belgium,1
+2011-11,Friday,11,Finland,1
+2011-11,Friday,11,France,1
+2011-11,Friday,11,Germany,2
+2011-11,Friday,11,Italy,1
+2011-11,Friday,11,United Kingdom,41
+2011-11,Friday,12,Cyprus,1
+2011-11,Friday,12,EIRE,2
+2011-11,Friday,12,France,2
+2011-11,Friday,12,Germany,2
+2011-11,Friday,12,United Kingdom,59
+2011-11,Friday,13,France,4
+2011-11,Friday,13,Germany,1
+2011-11,Friday,13,Italy,1
+2011-11,Friday,13,Norway,2
+2011-11,Friday,13,United Kingdom,45
+2011-11,Friday,14,Germany,1
+2011-11,Friday,14,Netherlands,1
+2011-11,Friday,14,United Kingdom,42
+2011-11,Friday,15,EIRE,1
+2011-11,Friday,15,France,2
+2011-11,Friday,15,Spain,1
+2011-11,Friday,15,United Kingdom,27
+2011-11,Friday,16,France,1
+2011-11,Friday,16,United Kingdom,17
+2011-11,Friday,17,United Kingdom,17
+2011-11,Monday,7,United Kingdom,1
+2011-11,Monday,8,EIRE,1
+2011-11,Monday,8,Finland,1
+2011-11,Monday,8,France,1
+2011-11,Monday,8,Sweden,1
+2011-11,Monday,8,United Kingdom,21
+2011-11,Monday,9,EIRE,1
+2011-11,Monday,9,Italy,1
+2011-11,Monday,9,Spain,1
+2011-11,Monday,9,United Kingdom,27
+2011-11,Monday,10,EIRE,3
+2011-11,Monday,10,Germany,2
+2011-11,Monday,10,Portugal,1
+2011-11,Monday,10,United Kingdom,27
+2011-11,Monday,11,EIRE,2
+2011-11,Monday,11,France,1
+2011-11,Monday,11,Portugal,1
+2011-11,Monday,11,United Kingdom,47
+2011-11,Monday,12,Belgium,1
+2011-11,Monday,12,Germany,1
+2011-11,Monday,12,United Kingdom,58
+2011-11,Monday,13,EIRE,1
+2011-11,Monday,13,France,3
+2011-11,Monday,13,Germany,1
+2011-11,Monday,13,United Kingdom,56
+2011-11,Monday,14,Germany,1
+2011-11,Monday,14,Portugal,2
+2011-11,Monday,14,United Kingdom,42
+2011-11,Monday,15,Austria,1
+2011-11,Monday,15,France,2
+2011-11,Monday,15,Germany,2
+2011-11,Monday,15,United Kingdom,40
+2011-11,Monday,16,France,1
+2011-11,Monday,16,Germany,1
+2011-11,Monday,16,United Kingdom,41
+2011-11,Monday,17,EIRE,1
+2011-11,Monday,17,United Kingdom,17
+2011-11,Sunday,9,United Kingdom,1
+2011-11,Sunday,10,Channel Islands,2
+2011-11,Sunday,10,EIRE,1
+2011-11,Sunday,10,Germany,1
+2011-11,Sunday,10,United Kingdom,18
+2011-11,Sunday,11,EIRE,1
+2011-11,Sunday,11,Germany,1
+2011-11,Sunday,11,Netherlands,1
+2011-11,Sunday,11,Spain,1
+2011-11,Sunday,11,United Kingdom,57
+2011-11,Sunday,12,France,2
+2011-11,Sunday,12,Germany,1
+2011-11,Sunday,12,United Kingdom,73
+2011-11,Sunday,13,EIRE,2
+2011-11,Sunday,13,Norway,1
+2011-11,Sunday,13,Spain,1
+2011-11,Sunday,13,Sweden,1
+2011-11,Sunday,13,United Kingdom,56
+2011-11,Sunday,14,Austria,1
+2011-11,Sunday,14,EIRE,1
+2011-11,Sunday,14,Germany,1
+2011-11,Sunday,14,United Kingdom,55
+2011-11,Sunday,15,Belgium,1
+2011-11,Sunday,15,EIRE,1
+2011-11,Sunday,15,France,1
+2011-11,Sunday,15,United Kingdom,41
+2011-11,Sunday,16,Switzerland,1
+2011-11,Sunday,16,United Kingdom,22
+2011-11,Thursday,8,EIRE,2
+2011-11,Thursday,8,France,1
+2011-11,Thursday,8,Germany,2
+2011-11,Thursday,8,Malta,1
+2011-11,Thursday,8,Portugal,1
+2011-11,Thursday,8,United Kingdom,13
+2011-11,Thursday,9,Channel Islands,1
+2011-11,Thursday,9,France,2
+2011-11,Thursday,9,Germany,4
+2011-11,Thursday,9,Italy,1
+2011-11,Thursday,9,Spain,1
+2011-11,Thursday,9,United Kingdom,24
+2011-11,Thursday,10,France,2
+2011-11,Thursday,10,Japan,1
+2011-11,Thursday,10,Netherlands,2
+2011-11,Thursday,10,Portugal,1
+2011-11,Thursday,10,Spain,1
+2011-11,Thursday,10,United Kingdom,37
+2011-11,Thursday,11,Australia,1
+2011-11,Thursday,11,France,4
+2011-11,Thursday,11,United Kingdom,38
+2011-11,Thursday,12,Australia,1
+2011-11,Thursday,12,Germany,3
+2011-11,Thursday,12,Portugal,2
+2011-11,Thursday,12,United Kingdom,61
+2011-11,Thursday,13,Belgium,1
+2011-11,Thursday,13,France,2
+2011-11,Thursday,13,Germany,2
+2011-11,Thursday,13,Spain,1
+2011-11,Thursday,13,United Kingdom,46
+2011-11,Thursday,14,EIRE,1
+2011-11,Thursday,14,Finland,2
+2011-11,Thursday,14,France,1
+2011-11,Thursday,14,Germany,1
+2011-11,Thursday,14,Norway,1
+2011-11,Thursday,14,United Kingdom,53
+2011-11,Thursday,14,Unspecified,1
+2011-11,Thursday,15,Belgium,1
+2011-11,Thursday,15,France,2
+2011-11,Thursday,15,Germany,3
+2011-11,Thursday,15,United Kingdom,47
+2011-11,Thursday,16,France,1
+2011-11,Thursday,16,Spain,1
+2011-11,Thursday,16,United Kingdom,47
+2011-11,Thursday,17,Germany,1
+2011-11,Thursday,17,Netherlands,1
+2011-11,Thursday,17,Spain,1
+2011-11,Thursday,17,United Kingdom,25
+2011-11,Thursday,18,France,1
+2011-11,Thursday,18,Spain,1
+2011-11,Thursday,18,United Kingdom,8
+2011-11,Thursday,19,Denmark,1
+2011-11,Thursday,19,EIRE,1
+2011-11,Thursday,19,United Kingdom,15
+2011-11,Thursday,20,United Kingdom,1
+2011-11,Tuesday,7,United Kingdom,1
+2011-11,Tuesday,8,EIRE,1
+2011-11,Tuesday,8,France,1
+2011-11,Tuesday,8,Italy,1
+2011-11,Tuesday,8,Switzerland,1
+2011-11,Tuesday,8,United Kingdom,18
+2011-11,Tuesday,9,EIRE,1
+2011-11,Tuesday,9,United Kingdom,48
+2011-11,Tuesday,10,Australia,1
+2011-11,Tuesday,10,Finland,1
+2011-11,Tuesday,10,France,1
+2011-11,Tuesday,10,Germany,2
+2011-11,Tuesday,10,United Kingdom,52
+2011-11,Tuesday,11,EIRE,1
+2011-11,Tuesday,11,France,2
+2011-11,Tuesday,11,United Kingdom,60
+2011-11,Tuesday,12,France,4
+2011-11,Tuesday,12,Germany,1
+2011-11,Tuesday,12,Sweden,1
+2011-11,Tuesday,12,United Kingdom,77
+2011-11,Tuesday,13,Belgium,1
+2011-11,Tuesday,13,EIRE,1
+2011-11,Tuesday,13,France,2
+2011-11,Tuesday,13,Germany,3
+2011-11,Tuesday,13,Netherlands,1
+2011-11,Tuesday,13,United Kingdom,77
+2011-11,Tuesday,14,Australia,1
+2011-11,Tuesday,14,EIRE,3
+2011-11,Tuesday,14,Germany,1
+2011-11,Tuesday,14,United Kingdom,62
+2011-11,Tuesday,15,EIRE,2
+2011-11,Tuesday,15,France,1
+2011-11,Tuesday,15,Germany,1
+2011-11,Tuesday,15,Japan,1
+2011-11,Tuesday,15,Spain,1
+2011-11,Tuesday,15,United Kingdom,58
+2011-11,Tuesday,16,Belgium,3
+2011-11,Tuesday,16,Italy,1
+2011-11,Tuesday,16,Netherlands,1
+2011-11,Tuesday,16,Spain,1
+2011-11,Tuesday,16,United Kingdom,32
+2011-11,Tuesday,17,EIRE,1
+2011-11,Tuesday,17,Sweden,1
+2011-11,Tuesday,17,United Kingdom,23
+2011-11,Tuesday,18,United Kingdom,5
+2011-11,Wednesday,8,EIRE,1
+2011-11,Wednesday,8,France,1
+2011-11,Wednesday,8,Germany,2
+2011-11,Wednesday,8,Netherlands,1
+2011-11,Wednesday,8,Switzerland,1
+2011-11,Wednesday,8,United Kingdom,23
+2011-11,Wednesday,9,France,1
+2011-11,Wednesday,9,Italy,1
+2011-11,Wednesday,9,United Kingdom,45
+2011-11,Wednesday,10,EIRE,3
+2011-11,Wednesday,10,Finland,1
+2011-11,Wednesday,10,Netherlands,1
+2011-11,Wednesday,10,United Kingdom,56
+2011-11,Wednesday,10,Unspecified,1
+2011-11,Wednesday,11,France,2
+2011-11,Wednesday,11,Germany,1
+2011-11,Wednesday,11,Netherlands,3
+2011-11,Wednesday,11,Poland,1
+2011-11,Wednesday,11,United Kingdom,58
+2011-11,Wednesday,12,Australia,1
+2011-11,Wednesday,12,France,1
+2011-11,Wednesday,12,Italy,1
+2011-11,Wednesday,12,United Kingdom,81
+2011-11,Wednesday,13,France,2
+2011-11,Wednesday,13,Germany,4
+2011-11,Wednesday,13,United Kingdom,78
+2011-11,Wednesday,14,EIRE,1
+2011-11,Wednesday,14,France,3
+2011-11,Wednesday,14,Germany,5
+2011-11,Wednesday,14,Netherlands,3
+2011-11,Wednesday,14,Norway,1
+2011-11,Wednesday,14,United Kingdom,50
+2011-11,Wednesday,15,EIRE,1
+2011-11,Wednesday,15,Finland,1
+2011-11,Wednesday,15,France,1
+2011-11,Wednesday,15,Germany,1
+2011-11,Wednesday,15,United Kingdom,61
+2011-11,Wednesday,16,France,1
+2011-11,Wednesday,16,Germany,2
+2011-11,Wednesday,16,Spain,1
+2011-11,Wednesday,16,United Kingdom,47
+2011-11,Wednesday,17,Denmark,1
+2011-11,Wednesday,17,EIRE,2
+2011-11,Wednesday,17,Germany,2
+2011-11,Wednesday,17,United Kingdom,16
+2011-12,Friday,8,Norway,1
+2011-12,Friday,8,United Kingdom,4
+2011-12,Friday,9,France,1
+2011-12,Friday,9,United Kingdom,14
+2011-12,Friday,10,Belgium,2
+2011-12,Friday,10,France,1
+2011-12,Friday,10,Germany,2
+2011-12,Friday,10,Norway,1
+2011-12,Friday,10,Portugal,1
+2011-12,Friday,10,USA,1
+2011-12,Friday,10,United Kingdom,19
+2011-12,Friday,11,Germany,1
+2011-12,Friday,11,United Kingdom,17
+2011-12,Friday,12,Finland,1
+2011-12,Friday,12,France,1
+2011-12,Friday,12,Germany,2
+2011-12,Friday,12,United Kingdom,29
+2011-12,Friday,13,Finland,1
+2011-12,Friday,13,France,1
+2011-12,Friday,13,United Kingdom,21
+2011-12,Friday,14,United Kingdom,12
+2011-12,Friday,15,United Kingdom,11
+2011-12,Friday,16,United Kingdom,15
+2011-12,Friday,17,United Kingdom,4
+2011-12,Monday,8,United Kingdom,3
+2011-12,Monday,9,Germany,1
+2011-12,Monday,9,Portugal,1
+2011-12,Monday,9,United Kingdom,4
+2011-12,Monday,10,Channel Islands,1
+2011-12,Monday,10,EIRE,2
+2011-12,Monday,10,USA,1
+2011-12,Monday,10,United Kingdom,6
+2011-12,Monday,11,United Kingdom,13
+2011-12,Monday,12,Norway,1
+2011-12,Monday,12,United Kingdom,17
+2011-12,Monday,13,Germany,1
+2011-12,Monday,13,United Kingdom,17
+2011-12,Monday,14,United Kingdom,18
+2011-12,Monday,15,United Kingdom,12
+2011-12,Monday,16,Denmark,1
+2011-12,Monday,16,France,1
+2011-12,Monday,16,Sweden,1
+2011-12,Monday,16,United Kingdom,15
+2011-12,Monday,17,United Kingdom,10
+2011-12,Sunday,10,United Kingdom,9
+2011-12,Sunday,11,United Kingdom,8
+2011-12,Sunday,12,United Kingdom,15
+2011-12,Sunday,13,France,1
+2011-12,Sunday,13,Germany,2
+2011-12,Sunday,13,United Kingdom,8
+2011-12,Sunday,14,United Kingdom,8
+2011-12,Sunday,15,EIRE,1
+2011-12,Sunday,15,Germany,1
+2011-12,Sunday,15,United Kingdom,9
+2011-12,Sunday,16,France,2
+2011-12,Sunday,16,United Kingdom,2
+2011-12,Thursday,8,EIRE,1
+2011-12,Thursday,8,Germany,1
+2011-12,Thursday,8,United Kingdom,6
+2011-12,Thursday,9,Germany,1
+2011-12,Thursday,9,United Kingdom,15
+2011-12,Thursday,10,Austria,1
+2011-12,Thursday,10,United Kingdom,18
+2011-12,Thursday,11,France,1
+2011-12,Thursday,11,Germany,1
+2011-12,Thursday,11,United Kingdom,25
+2011-12,Thursday,12,Netherlands,1
+2011-12,Thursday,12,United Kingdom,35
+2011-12,Thursday,13,United Kingdom,33
+2011-12,Thursday,14,United Kingdom,22
+2011-12,Thursday,15,EIRE,1
+2011-12,Thursday,15,United Kingdom,29
+2011-12,Thursday,16,France,1
+2011-12,Thursday,16,United Kingdom,15
+2011-12,Thursday,17,EIRE,2
+2011-12,Thursday,17,Finland,1
+2011-12,Thursday,17,France,1
+2011-12,Thursday,17,United Kingdom,7
+2011-12,Thursday,18,United Kingdom,13
+2011-12,Thursday,19,United Kingdom,9
+2011-12,Thursday,20,United Kingdom,1
+2011-12,Tuesday,8,France,1
+2011-12,Tuesday,8,Portugal,1
+2011-12,Tuesday,8,United Kingdom,2
+2011-12,Tuesday,9,Greece,1
+2011-12,Tuesday,9,Italy,1
+2011-12,Tuesday,9,United Kingdom,8
+2011-12,Tuesday,10,France,2
+2011-12,Tuesday,10,United Kingdom,9
+2011-12,Tuesday,11,United Kingdom,17
+2011-12,Tuesday,12,United Kingdom,26
+2011-12,Tuesday,13,United Kingdom,10
+2011-12,Tuesday,14,Belgium,1
+2011-12,Tuesday,14,Spain,1
+2011-12,Tuesday,14,United Kingdom,12
+2011-12,Tuesday,15,Belgium,1
+2011-12,Tuesday,15,United Kingdom,7
+2011-12,Tuesday,16,France,1
+2011-12,Tuesday,16,United Kingdom,7
+2011-12,Tuesday,17,United Kingdom,6
+2011-12,Wednesday,8,EIRE,2
+2011-12,Wednesday,8,France,1
+2011-12,Wednesday,8,Germany,1
+2011-12,Wednesday,8,United Kingdom,4
+2011-12,Wednesday,9,United Kingdom,7
+2011-12,Wednesday,10,United Kingdom,9
+2011-12,Wednesday,11,EIRE,1
+2011-12,Wednesday,11,United Kingdom,11
+2011-12,Wednesday,12,United Kingdom,22
+2011-12,Wednesday,13,United Kingdom,12
+2011-12,Wednesday,14,United Kingdom,10
+2011-12,Wednesday,15,France,1
+2011-12,Wednesday,15,Germany,1
+2011-12,Wednesday,15,Iceland,1
+2011-12,Wednesday,15,Netherlands,2
+2011-12,Wednesday,15,Portugal,1
+2011-12,Wednesday,15,United Kingdom,6
+2011-12,Wednesday,16,Germany,2
+2011-12,Wednesday,16,United Kingdom,5
+2011-12,Wednesday,17,Spain,1
+2011-12,Wednesday,17,United Kingdom,5

@@ -1,0 +1,152 @@
+import pandas as pd
+import plotly.express as px
+import streamlit as st
+
+MAROON = '#800000'
+GOLD = '#D4A017'
+DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+
+SEGMENTS = {
+    'The Power Restockers': ('Recent, frequent, high-spending', 'Personal contact, and a call if they go quiet'),
+    'The Top-Up Crew': ('Steady, mid-spending', 'A reason to order more often'),
+    'The Fresh Checkouts': ('Recent, low-spending', 'A prompt follow-up offer'),
+    'The One-and-Dones': ('Lapsed, low-spending', 'One low-cost win-back email')
+}
+
+st.set_page_config(page_title='BasketIQ Customer Dashboard', page_icon='🛍️', layout='wide')
+
+
+@st.cache_data
+def load_data():
+    customers = pd.read_csv('data/customers.csv', dtype={'CustomerID': str})
+    customers['Flagged'] = customers['ChurnRisk'] >= 0.35
+    return (customers, pd.read_csv('data/monthly_sales.csv'),
+            pd.read_csv('data/products.csv'), pd.read_csv('data/orders.csv'))
+
+
+def show(fig):
+    fig.update_layout(xaxis_title=None, yaxis_title=None, legend_title=None,
+                      margin=dict(l=10, r=30, t=50, b=10))
+    st.plotly_chart(fig, width='stretch')
+
+
+def overview(customers, monthly, products, orders):
+    st.title('How is the shop doing?')
+    col1, col2, col3, col4 = st.columns(4)
+    col1.metric('Total sales', f"£{monthly['LineTotal'].sum():,.0f}")
+    col2.metric('Orders', f"{orders['Orders'].sum():,}")
+    col3.metric('Known customers', f'{len(customers):,}')
+    col4.metric('Customers at risk', f"{customers['Flagged'].sum():,}")
+
+    sales = monthly.groupby('Month', as_index=False)['LineTotal'].sum()
+    sales['Month'] = pd.to_datetime(sales['Month'])
+    fig = px.line(sales, x='Month', y='LineTotal', markers=True, title='Sales by month',
+                  color_discrete_sequence=[MAROON], labels={'LineTotal': 'Sales'})
+    fig.update_yaxes(tickprefix='£', rangemode='tozero')
+    show(fig)
+    st.caption('December 2011 covers nine days only, so the drop at the end is not a real fall in sales. '
+               'Total sales include orders with no customer ID, which cannot be linked to a customer.')
+
+
+def segments(customers, monthly, products, orders):
+    st.title('Who are our customers?')
+    table = customers.groupby('SegmentName').agg(
+        Customers=('CustomerID', 'count'), Sales=('Monetary', 'sum'),
+        Recency=('Recency', 'median'), Orders=('Frequency', 'median'), Spend=('Monetary', 'median'))
+    table = table.reindex([name for name in SEGMENTS if name in table.index])
+    table['Share of customers'] = table['Customers'] / table['Customers'].sum() * 100
+    table['Share of sales'] = table['Sales'] / table['Sales'].sum() * 100
+
+    fig = px.bar(table.reset_index(), x='SegmentName', y=['Share of customers', 'Share of sales'],
+                 barmode='group', color_discrete_sequence=[GOLD, MAROON], text_auto='.1f',
+                 title='Share of customers and share of sales (%)',
+                 labels={'SegmentName': 'Segment', 'value': 'Share (%)', 'variable': 'Measure'})
+    show(fig)
+
+    st.subheader('What makes each group different')
+    summary = pd.DataFrame({
+        'Segment': table.index,
+        'In plain terms': [SEGMENTS[name][0] for name in table.index],
+        'Customers': table['Customers'].map('{:,}'.format),
+        'Days since last order': table['Recency'].map('{:.0f}'.format),
+        'Orders': table['Orders'].map('{:.0f}'.format),
+        'Spend': table['Spend'].map('£{:,.2f}'.format),
+        'What to do': [SEGMENTS[name][1] for name in table.index]
+    })
+    st.table(summary.set_index('Segment'))
+    st.caption('Days, orders and spend show the typical (median) customer in each group over the full year.')
+
+
+def at_risk(customers, monthly, products, orders):
+    st.title('Who should we contact now?')
+    chosen = st.multiselect('Show these segments', list(SEGMENTS), default=list(SEGMENTS))
+    group = customers[customers['SegmentName'].isin(chosen)]
+    risky = group[group['Flagged']].sort_values('ExpectedSpend', ascending=False)
+
+    col1, col2, col3 = st.columns(3)
+    col1.metric('Customers at risk', f'{len(risky):,}')
+    col2.metric('Expected spend at risk', f"£{risky['ExpectedSpend'].sum():,.0f}",
+                help='What these customers would spend in 90 days at their usual rate')
+    col3.metric('Already gone quiet', f"{group['ChurnRisk'].isna().sum():,}",
+                help='No order since 1 March 2011, so no prediction was made')
+
+    st.info('**How to use this list:** start at the top, where the most money is at stake. '
+            'In testing, the model found 8 in 10 of the customers who left, but more than 4 in 10 of its '
+            'warnings were false alarms. Use it for low-cost contact such as an email.')
+
+    table = risky[['CustomerID', 'SegmentName', 'Country', 'Recency', 'ChurnRisk', 'ExpectedSpend']].copy()
+    table['ChurnRisk'] = table['ChurnRisk'] * 100
+    table.columns = ['Customer', 'Segment', 'Country', 'Days since last order',
+                     'Risk of leaving (%)', 'Expected spend, 90 days (£)']
+    st.dataframe(table, hide_index=True, width='stretch', column_config={
+        'Risk of leaving (%)': st.column_config.ProgressColumn(format='%.0f%%', min_value=0, max_value=100),
+        'Expected spend, 90 days (£)': st.column_config.NumberColumn(format='£%.2f')
+    })
+    st.download_button('Download this list', table.to_csv(index=False).encode('utf-8-sig'),
+                       'customers_at_risk.csv', 'text/csv')
+    st.caption('Predictions are for the 90 days after 9 December 2011. The model learnt from the weeks before '
+               'Christmas, so it may understate the risk in the quieter months that follow. '
+               'Expected spend is a guide for ranking customers and not a sales budget.')
+
+
+def products_orders(customers, monthly, products, orders):
+    st.title('What sells, and when?')
+    measure = st.radio('Rank products by', ['Units', 'Sales'], horizontal=True,
+                       format_func={'Units': 'Units sold', 'Sales': 'Sales (£)'}.get)
+    top = (products.groupby(['StockCode', 'Product'], as_index=False)[['Units', 'Sales']].sum()
+           .nlargest(10, measure).sort_values(measure))
+    fig = px.bar(top, x=measure, y='Product', orientation='h', title='Top 10 products',
+                 color_discrete_sequence=[MAROON], text_auto=',.0f')
+    show(fig)
+
+    col1, col2 = st.columns(2)
+    by_day = orders.groupby('Day')['Orders'].sum().reindex(DAYS, fill_value=0).reset_index()
+    by_hour = orders.groupby('Hour', as_index=False)['Orders'].sum()
+    with col1:
+        show(px.bar(by_day, x='Day', y='Orders', title='Orders by day',
+                    color_discrete_sequence=[MAROON]))
+    with col2:
+        show(px.bar(by_hour, x='Hour', y='Orders', title='Orders by hour (24-hour clock)',
+                    color_discrete_sequence=[GOLD]))
+
+
+PAGES = {
+    'Overview': overview,
+    'Customer segments': segments,
+    'Customers at risk': at_risk,
+    'Products and orders': products_orders
+}
+
+customers, monthly, products, orders = load_data()
+
+st.sidebar.title('BasketIQ')
+page = st.sidebar.radio('Go to', list(PAGES))
+countries = monthly.groupby('Country')['LineTotal'].sum().sort_values(ascending=False).index
+country = st.sidebar.selectbox('Country', ['All countries', *countries])
+st.sidebar.caption('Data: online gift retailer, 1 December 2010 to 9 December 2011')
+
+data = [customers, monthly, products, orders]
+if country != 'All countries':
+    data = [table[table['Country'] == country] for table in data]
+
+PAGES[page](*data)
