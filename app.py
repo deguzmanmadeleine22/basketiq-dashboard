@@ -4,6 +4,7 @@ import streamlit as st
 
 MAROON = '#800000'
 GOLD = '#D4A017'
+LIGHT_GOLD = '#F0D58A'
 DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 
 SEGMENTS = {
@@ -18,7 +19,7 @@ st.set_page_config(page_title='BasketIQ Customer Dashboard', page_icon='🛍️'
 st.markdown(f'''
 <style>
 [data-testid="stMetric"] {{
-    background-color: {GOLD};
+    background-color: {LIGHT_GOLD};
     border: 3px solid {MAROON};
 }}
 [data-testid="stMetricLabel"], [data-testid="stMetricLabel"] *,
