@@ -18,8 +18,10 @@ st.set_page_config(page_title='BasketIQ Customer Dashboard', page_icon='🛍️'
 st.markdown(f'''
 <style>
 [data-testid="stMetric"] {{
-    background-color: #F0D58A;
+    background-color: {GOLD};
+    border: 3px solid {MAROON};
 }}
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] *,
 [data-testid="stMetricValue"], [data-testid="stMetricValue"] * {{
     font-weight: 700;
 }}
