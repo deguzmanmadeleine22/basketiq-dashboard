@@ -267,6 +267,8 @@ elif market == 'Overseas':
     chosen_countries = [name for name in countries if name not in ('United Kingdom', 'Unspecified')]
 elif market == 'Choose countries':
     chosen_countries = st.sidebar.multiselect('Countries', countries, placeholder='Pick one or more')
+    if not chosen_countries:
+        st.sidebar.caption('No country picked yet, so all markets are shown.')
 else:
     chosen_countries = []
 st.sidebar.caption('Data: online gift retailer, 1 December 2010 to 9 December 2011')
