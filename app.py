@@ -28,7 +28,7 @@ st.markdown(f'''
     color: {MAROON} !important;
     font-weight: 700;
     opacity: 1;
-
+}}
 [data-testid="stAlertContainer"] {{
     background-color: #F0D58A !important;
 }}
