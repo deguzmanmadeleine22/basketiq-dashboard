@@ -41,7 +41,7 @@ st.markdown('''
     background-color: #F9DFC8 !important;
 }
 [data-testid="stAlertContainer"] * {
-    color: #4A1019 !important;
+    color: {MAROON} !important;
 }
 </style>
 ''', unsafe_allow_html=True)
