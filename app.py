@@ -154,10 +154,6 @@ def at_risk(customers, monthly, products, orders):
     col3.metric('Already gone quiet', f"{group['ChurnRisk'].isna().sum():,}", border=True,
                 help='No order since 1 March 2011, so no prediction was made')
 
-    st.info('**How to use this list:** start at the top, where the most money is at stake. '
-            'In testing, the model found 8 in 10 of the customers who left, but more than 4 in 10 of its '
-            'warnings were false alarms. Use it for low-cost contact such as an email.')
-
     if risky.empty:
         st.info('No customers are at risk for this choice.')
         return
@@ -181,6 +177,12 @@ def at_risk(customers, monthly, products, orders):
     display = table.copy()
     display['Risk of leaving (%)'] = display['Risk of leaving (%)'].map('{:.0f}%'.format)
     display['Expected spend, 90 days (£)'] = display['Expected spend, 90 days (£)'].map('£{:,.2f}'.format)
+    
+    st.subheader('Customers to contact')
+    st.markdown('The customers with the most expected spend are listed first, so contact them in this order. '
+                'Start with a cheap email, because more than 4 in 10 people on this list would probably '
+                'have stayed anyway.')
+    
     with st.container(height=480, border=False):
         st.table(display.set_index('Customer'))
 
