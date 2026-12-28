@@ -15,6 +15,16 @@ SEGMENTS = {
 
 st.set_page_config(page_title='BasketIQ Customer Dashboard', page_icon='🛍️', layout='wide')
 
+st.markdown(f'''
+<style>
+[data-testid="stMetric"] {{
+    background-color: {GOLD};
+}}
+[data-testid="stMetricValue"], [data-testid="stMetricValue"] * {{
+    font-weight: 700;
+}}
+</style>
+''', unsafe_allow_html=True)
 
 @st.cache_data
 def load_data():
