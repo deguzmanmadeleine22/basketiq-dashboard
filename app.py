@@ -28,6 +28,12 @@ st.markdown(f'''
     color: {MAROON} !important;
     font-weight: 700;
     opacity: 1;
+
+[data-testid="stAlertContainer"] {{
+    background-color: #F0D58A !important;
+}}
+[data-testid="stAlertContainer"] * {{
+    color: {MAROON} !important;
 }}
 </style>
 ''', unsafe_allow_html=True)
@@ -115,9 +121,11 @@ def at_risk(customers, monthly, products, orders):
     table['ChurnRisk'] = table['ChurnRisk'] * 100
     table.columns = ['Customer', 'Segment', 'Country', 'Days since last order',
                      'Risk of leaving (%)', 'Expected spend, 90 days (£)']
-    st.dataframe(table, hide_index=True, width='stretch', column_config={
-        'Risk of leaving (%)': st.column_config.ProgressColumn(format='%.0f%%', min_value=0, max_value=100),
-        'Expected spend, 90 days (£)': st.column_config.NumberColumn(format='£%.2f')
+    display = table.copy()
+    display['Risk of leaving (%)'] = display['Risk of leaving (%)'].map('{:.0f}%'.format)
+    display['Expected spend, 90 days (£)'] = display['Expected spend, 90 days (£)'].map('£{:,.2f}'.format)
+    with st.container(height=480):
+        st.table(display.set_index('Customer'))
     })
     st.download_button('Download this list', table.to_csv(index=False).encode('utf-8-sig'),
                        'customers_at_risk.csv', 'text/csv')
