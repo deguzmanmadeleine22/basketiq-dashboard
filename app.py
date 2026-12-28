@@ -74,6 +74,10 @@ def overview(customers, monthly, products, orders):
 
     sales = monthly.groupby('Month', as_index=False)['LineTotal'].sum()
     sales['Month'] = pd.to_datetime(sales['Month'])
+    if len(sales) > 1:
+        months = list(sales['Month'].dt.strftime('%b %Y'))
+        first, last = st.select_slider('Months to show in the chart', months, value=(months[0], months[-1]))
+        sales = sales.iloc[months.index(first):months.index(last) + 1]
     fig = px.line(sales, x='Month', y='LineTotal', markers=True, title='Sales by month',
                   color_discrete_sequence=[MAROON], labels={'LineTotal': 'Sales'})
     fig.update_traces(line_width=4, marker_size=12)
@@ -85,6 +89,9 @@ def overview(customers, monthly, products, orders):
 
 def segments(customers, monthly, products, orders):
     st.title('Who are our customers?')
+    if customers.empty:
+        st.info('There are no known customers for this choice of country.')
+        return
     table = customers.groupby('SegmentName').agg(
         Customers=('CustomerID', 'count'), Sales=('Monetary', 'sum'),
         Recency=('Recency', 'median'), Orders=('Frequency', 'median'), Spend=('Monetary', 'median'))
@@ -118,6 +125,15 @@ def at_risk(customers, monthly, products, orders):
     group = customers[customers['SegmentName'].isin(chosen)]
     risky = group[group['Flagged']].sort_values('ExpectedSpend', ascending=False)
 
+    with st.expander('More filters'):
+        left, middle, right = st.columns(3)
+        min_risk = left.slider('Minimum risk of leaving (%)', 35, 100, 35, step=5)
+        min_spend = middle.number_input('Minimum expected spend (£)', min_value=0, value=0, step=50)
+        search = right.text_input('Find a customer number').strip()
+    risky = risky[(risky['ChurnRisk'] >= min_risk / 100) & (risky['ExpectedSpend'] >= min_spend)]
+    if search:
+        risky = risky[risky['CustomerID'].str.contains(search, regex=False)]
+
     col1, col2, col3 = st.columns(3)
     col1.metric('Customers at risk', f'{len(risky):,}', border=True)
     col2.metric('Expected spend at risk', f"£{risky['ExpectedSpend'].sum():,.0f}", border=True,
@@ -149,23 +165,36 @@ def at_risk(customers, monthly, products, orders):
 
 def products_orders(customers, monthly, products, orders):
     st.title('What sells, and when?')
-    measure = st.radio('Rank products by', ['Units', 'Sales'], horizontal=True,
-                       format_func={'Units': 'Units sold', 'Sales': 'Sales (£)'}.get)
+    left, middle, right = st.columns(3)
+    measure = left.radio('Rank products by', ['Units', 'Sales'], horizontal=True,
+                         format_func={'Units': 'Units sold', 'Sales': 'Sales (£)'}.get)
+    how_many = middle.slider('Number of products', 5, 25, 10, step=5)
+    search = right.text_input('Find a product', placeholder='For example: cake').strip()
+    if search:
+        products = products[products['Product'].str.contains(search, case=False, regex=False, na=False)]
     top = (products.groupby(['StockCode', 'Product'], as_index=False)[['Units', 'Sales']].sum()
-           .nlargest(10, measure).sort_values(measure))
-    fig = px.bar(top, x=measure, y='Product', orientation='h', title='Top 10 products',
-                 color_discrete_sequence=[MAROON], text_auto=',.0f')
-    show(fig)
+           .nlargest(how_many, measure).sort_values(measure))
+    if top.empty:
+        st.info('No products match this search.')
+    else:
+        fig = px.bar(top, x=measure, y='Product', orientation='h', title=f'Top {len(top)} products',
+                     color_discrete_sequence=[MAROON], text_auto=',.0f', height=150 + 32 * len(top))
+        show(fig)
 
+    day = st.selectbox('Show order hours for', ['All days', *DAYS])
     col1, col2 = st.columns(2)
     by_day = orders.groupby('Day')['Orders'].sum().reindex(DAYS, fill_value=0).reset_index()
-    by_hour = orders.groupby('Hour', as_index=False)['Orders'].sum()
+    day_orders = orders if day == 'All days' else orders[orders['Day'] == day]
+    by_hour = day_orders.groupby('Hour', as_index=False)['Orders'].sum()
     with col1:
         show(px.bar(by_day, x='Day', y='Orders', title='Orders by day',
                     color_discrete_sequence=[MAROON]))
     with col2:
-        show(px.bar(by_hour, x='Hour', y='Orders', title='Orders by hour (24-hour clock)',
-                    color_discrete_sequence=[GOLD]))
+        if by_hour.empty:
+            st.info(f'There are no orders on a {day} for this choice.')
+        else:
+            show(px.bar(by_hour, x='Hour', y='Orders', title=f'Orders by hour: {day} (24-hour clock)',
+                        color_discrete_sequence=[GOLD]))
 
 
 PAGES = {
@@ -180,11 +209,11 @@ customers, monthly, products, orders = load_data()
 st.sidebar.title('BasketIQ')
 page = st.sidebar.radio('Go to', list(PAGES))
 countries = monthly.groupby('Country')['LineTotal'].sum().sort_values(ascending=False).index
-country = st.sidebar.selectbox('Country', ['All countries', *countries])
+chosen_countries = st.sidebar.multiselect('Countries', list(countries), placeholder='All countries')
 st.sidebar.caption('Data: online gift retailer, 1 December 2010 to 9 December 2011')
 
 data = [customers, monthly, products, orders]
-if country != 'All countries':
-    data = [table[table['Country'] == country] for table in data]
+if chosen_countries:
+    data = [table[table['Country'].isin(chosen_countries)] for table in data]
 
 PAGES[page](*data)
