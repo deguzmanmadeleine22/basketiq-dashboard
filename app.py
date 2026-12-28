@@ -38,10 +38,10 @@ st.markdown('''
     opacity: 1;
 }
 [data-testid="stAlertContainer"] {
-    background-color: #F0D58A !important;
+    background-color: #F2D6D3 !important;
 }
 [data-testid="stAlertContainer"] * {
-    color: #800000 !important;
+    color: #4A1019 !important;
 }
 </style>
 ''', unsafe_allow_html=True)
