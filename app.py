@@ -74,10 +74,6 @@ def overview(customers, monthly, products, orders):
 
     sales = monthly.groupby('Month', as_index=False)['LineTotal'].sum()
     sales['Month'] = pd.to_datetime(sales['Month'])
-    if len(sales) > 1:
-        months = list(sales['Month'].dt.strftime('%b %Y'))
-        first, last = st.select_slider('Months to show in the chart', months, value=(months[0], months[-1]))
-        sales = sales.iloc[months.index(first):months.index(last) + 1]
     fig = px.line(sales, x='Month', y='LineTotal', markers=True, title='Sales by month',
                   color_discrete_sequence=[MAROON], labels={'LineTotal': 'Sales'})
     fig.update_traces(line_width=4, marker_size=12)
@@ -103,6 +99,7 @@ def segments(customers, monthly, products, orders):
                  barmode='group', color_discrete_sequence=[GOLD, MAROON], text_auto='.1f',
                  title='Share of customers and share of sales (%)',
                  labels={'SegmentName': 'Segment', 'value': 'Share (%)', 'variable': 'Measure'})
+    fig.update_traces(textposition='outside', textfont=dict(size=15, color='#4A1019'), cliponaxis=False)
     show(fig)
 
     st.subheader('What makes each group different')
@@ -118,21 +115,22 @@ def segments(customers, monthly, products, orders):
     st.table(summary.set_index('Segment'))
     st.caption('Days, orders and spend show the typical (median) customer in each group over the full year.')
 
+    st.subheader('Plan a campaign')
+    name = st.selectbox('Which group do you want to target?', list(table.index))
+    target = customers[customers['SegmentName'] == name].sort_values('Monetary', ascending=False)
+    st.markdown(f'**{SEGMENTS[name][1]}.** This would go to {len(target):,} customers, '
+                f'who spent £{target["Monetary"].sum():,.0f} over the year.')
+    campaign = target[['CustomerID', 'Country', 'Recency', 'Frequency', 'Monetary']].copy()
+    campaign.columns = ['Customer', 'Country', 'Days since last order', 'Orders', 'Spend (£)']
+    st.download_button('Download this group', campaign.to_csv(index=False).encode('utf-8-sig'),
+                       'campaign_list.csv', 'text/csv')
+
 
 def at_risk(customers, monthly, products, orders):
     st.title('Who should we contact now?')
     chosen = st.multiselect('Show these segments', list(SEGMENTS), default=list(SEGMENTS))
     group = customers[customers['SegmentName'].isin(chosen)]
     risky = group[group['Flagged']].sort_values('ExpectedSpend', ascending=False)
-
-    with st.expander('More filters'):
-        left, middle, right = st.columns(3)
-        min_risk = left.slider('Minimum risk of leaving (%)', 35, 100, 35, step=5)
-        min_spend = middle.number_input('Minimum expected spend (£)', min_value=0, value=0, step=50)
-        search = right.text_input('Find a customer number').strip()
-    risky = risky[(risky['ChurnRisk'] >= min_risk / 100) & (risky['ExpectedSpend'] >= min_spend)]
-    if search:
-        risky = risky[risky['CustomerID'].str.contains(search, regex=False)]
 
     col1, col2, col3 = st.columns(3)
     col1.metric('Customers at risk', f'{len(risky):,}', border=True)
@@ -145,7 +143,18 @@ def at_risk(customers, monthly, products, orders):
             'In testing, the model found 8 in 10 of the customers who left, but more than 4 in 10 of its '
             'warnings were false alarms. Use it for low-cost contact such as an email.')
 
-    table = risky[['CustomerID', 'SegmentName', 'Country', 'Recency', 'ChurnRisk', 'ExpectedSpend']].copy()
+    if risky.empty:
+        st.info('No customers are at risk for this choice.')
+        return
+
+    limit = st.number_input('How many customers can you contact?', min_value=1, max_value=len(risky),
+                            value=min(100, len(risky)), step=10)
+    contact = risky.head(limit)
+    covered = contact['ExpectedSpend'].sum()
+    share = covered / risky['ExpectedSpend'].sum() * 100
+    st.markdown(f'**Contacting the top {limit:,} covers £{covered:,.0f}, or {share:.0f}% of the expected spend at risk.**')
+
+    table = contact[['CustomerID', 'SegmentName', 'Country', 'Recency', 'ChurnRisk', 'ExpectedSpend']].copy()
     table['ChurnRisk'] = table['ChurnRisk'] * 100
     table.columns = ['Customer', 'Segment', 'Country', 'Days since last order',
                      'Risk of leaving (%)', 'Expected spend, 90 days (£)']
@@ -208,8 +217,16 @@ customers, monthly, products, orders = load_data()
 
 st.sidebar.title('BasketIQ')
 page = st.sidebar.radio('Go to', list(PAGES))
-countries = monthly.groupby('Country')['LineTotal'].sum().sort_values(ascending=False).index
-chosen_countries = st.sidebar.multiselect('Countries', list(countries), placeholder='All countries')
+market = st.sidebar.radio('Market', ['All markets', 'UK', 'Overseas', 'Choose countries'])
+countries = list(monthly.groupby('Country')['LineTotal'].sum().sort_values(ascending=False).index)
+if market == 'UK':
+    chosen_countries = ['United Kingdom']
+elif market == 'Overseas':
+    chosen_countries = [name for name in countries if name not in ('United Kingdom', 'Unspecified')]
+elif market == 'Choose countries':
+    chosen_countries = st.sidebar.multiselect('Countries', countries, placeholder='Pick one or more')
+else:
+    chosen_countries = []
 st.sidebar.caption('Data: online gift retailer, 1 December 2010 to 9 December 2011')
 
 data = [customers, monthly, products, orders]
