@@ -64,6 +64,10 @@ def show(fig):
     st.plotly_chart(fig, width='stretch')
 
 
+def insight(text):
+    st.info(f'**What this means:** {text}')
+
+
 def overview(customers, monthly, products, orders):
     st.title('How is the shop doing?')
     col1, col2, col3, col4 = st.columns(4)
@@ -79,6 +83,12 @@ def overview(customers, monthly, products, orders):
     fig.update_traces(line_width=4, marker_size=12)
     fig.update_yaxes(tickprefix='£', rangemode='tozero')
     show(fig)
+    full = sales[sales['Month'] < '2011-12-01']
+    if len(full) > 1:
+        best = full.loc[full['LineTotal'].idxmax()]
+        others = full.drop(best.name)['LineTotal'].mean()
+        insight(f'{best["Month"]:%B %Y} was the strongest month at £{best["LineTotal"]:,.0f}, against an average of '
+                f'£{others:,.0f} in the other full months. Have stock and staff ready before that time of year.')
     st.caption('December 2011 covers nine days only, so the drop at the end is not a real fall in sales. '
                'Total sales include orders with no customer ID, which cannot be linked to a customer.')
 
@@ -101,6 +111,10 @@ def segments(customers, monthly, products, orders):
                  labels={'SegmentName': 'Segment', 'value': 'Share (%)', 'variable': 'Measure'})
     fig.update_traces(textposition='outside', textfont=dict(size=15, color='#4A1019'), cliponaxis=False)
     show(fig)
+    if len(table) > 1:
+        top = table.loc[table['Share of sales'].idxmax()]
+        insight(f'{top.name} are {top["Share of customers"]:.0f}% of customers and bring in '
+                f'{top["Share of sales"]:.0f}% of sales. Protect this group first.')
 
     st.subheader('What makes each group different')
     summary = pd.DataFrame({
@@ -116,6 +130,7 @@ def segments(customers, monthly, products, orders):
     st.caption('Days, orders and spend show the typical (median) customer in each group over the full year.')
 
     st.subheader('Plan a campaign')
+    st.caption('Use this when you have chosen a group and need the list of customers to send the offer to.')
     name = st.selectbox('Which group do you want to target?', list(table.index))
     target = customers[customers['SegmentName'] == name].sort_values('Monetary', ascending=False)
     st.markdown(f'**{SEGMENTS[name][1]}.** This would go to {len(target):,} customers, '
@@ -153,6 +168,10 @@ def at_risk(customers, monthly, products, orders):
     covered = contact['ExpectedSpend'].sum()
     share = covered / risky['ExpectedSpend'].sum() * 100
     st.markdown(f'**Contacting the top {limit:,} covers £{covered:,.0f}, or {share:.0f}% of the expected spend at risk.**')
+    extra = risky['ExpectedSpend'].iloc[limit:limit + 50]
+    if len(extra):
+        insight(f'Contacting {len(extra)} more would cover another £{extra.sum():,.0f}, or about '
+                f'£{extra.mean():,.0f} each. Stop adding customers when that is no longer worth the cost of contact.')
 
     table = contact[['CustomerID', 'SegmentName', 'Country', 'Recency', 'ChurnRisk', 'ExpectedSpend']].copy()
     table['ChurnRisk'] = table['ChurnRisk'] * 100
@@ -174,9 +193,12 @@ def at_risk(customers, monthly, products, orders):
 
 def products_orders(customers, monthly, products, orders):
     st.title('What sells, and when?')
+    st.caption('Rank by units to plan packing and storage, or by sales to see what brings in the most money. '
+               'Search a word such as cake to check a whole range.')
     left, middle, right = st.columns(3)
     measure = left.radio('Rank products by', ['Units', 'Sales'], horizontal=True,
                          format_func={'Units': 'Units sold', 'Sales': 'Sales (£)'}.get)
+    total = products[measure].sum()
     how_many = middle.slider('Number of products', 5, 25, 10, step=5)
     search = right.text_input('Find a product', placeholder='For example: cake').strip()
     if search:
@@ -189,8 +211,13 @@ def products_orders(customers, monthly, products, orders):
         fig = px.bar(top, x=measure, y='Product', orientation='h', title=f'Top {len(top)} products',
                      color_discrete_sequence=[MAROON], text_auto=',.0f', height=150 + 32 * len(top))
         show(fig)
+        insight(f'These {len(top)} products make up {top[measure].sum() / total * 100:.1f}% of all '
+                f'{"units sold" if measure == "Units" else "sales"}. Check their stock levels first, '
+                f'starting with {top["Product"].iloc[-1]}.')
 
-    day = st.selectbox('Show order hours for', ['All days', *DAYS])
+    st.subheader('When do we need more staff?')
+    day = st.selectbox('Show order hours for', ['All days', *DAYS],
+                       help='Pick a day to plan its packing and customer service shifts')
     col1, col2 = st.columns(2)
     by_day = orders.groupby('Day')['Orders'].sum().reindex(DAYS, fill_value=0).reset_index()
     day_orders = orders if day == 'All days' else orders[orders['Day'] == day]
@@ -205,6 +232,16 @@ def products_orders(customers, monthly, products, orders):
             show(px.bar(by_hour, x='Hour', y='Orders', title=f'Orders by hour: {day} (24-hour clock)',
                         color_discrete_sequence=[GOLD]))
 
+    if not by_hour.empty:
+        hours = by_hour.set_index('Hour')['Orders'].reindex(range(24), fill_value=0)
+        blocks = {start: hours.loc[start:start + 2].sum() for start in range(22)}
+        start = max(blocks, key=blocks.get)
+        busiest = by_day.loc[by_day['Orders'].idxmax(), 'Day']
+        when = 'Across all days' if day == 'All days' else f'On a {day}'
+        insight(f'{busiest} is the busiest day. {when}, {blocks[start] / hours.sum() * 100:.0f}% of orders arrive '
+                f'between {start}:00 and {start + 3}:00, so plan the most packing staff around those hours. '
+                'These are the times orders are placed, so they do not show the best time to send emails.')
+
 
 PAGES = {
     'Overview': overview,
@@ -217,7 +254,8 @@ customers, monthly, products, orders = load_data()
 
 st.sidebar.title('BasketIQ')
 page = st.sidebar.radio('Go to', list(PAGES))
-market = st.sidebar.radio('Market', ['All markets', 'UK', 'Overseas', 'Choose countries'])
+market = st.sidebar.radio('Market', ['All markets', 'UK', 'Overseas', 'Choose countries'],
+                          help='Compare UK and Overseas to see which market is behind a change')
 countries = list(monthly.groupby('Country')['LineTotal'].sum().sort_values(ascending=False).index)
 if market == 'UK':
     chosen_countries = ['United Kingdom']
