@@ -33,10 +33,10 @@ def show(fig):
 def overview(customers, monthly, products, orders):
     st.title('How is the shop doing?')
     col1, col2, col3, col4 = st.columns(4)
-    col1.metric('Total sales', f"£{monthly['LineTotal'].sum():,.0f}")
-    col2.metric('Orders', f"{orders['Orders'].sum():,}")
-    col3.metric('Known customers', f'{len(customers):,}')
-    col4.metric('Customers at risk', f"{customers['Flagged'].sum():,}")
+    col1.metric('Total sales', f"£{monthly['LineTotal'].sum():,.0f}", border=True)
+    col2.metric('Orders', f"{orders['Orders'].sum():,}", border=True)
+    col3.metric('Known customers', f'{len(customers):,}', border=True)
+    col4.metric('Customers at risk', f"{customers['Flagged'].sum():,}", border=True)
 
     sales = monthly.groupby('Month', as_index=False)['LineTotal'].sum()
     sales['Month'] = pd.to_datetime(sales['Month'])
@@ -85,10 +85,10 @@ def at_risk(customers, monthly, products, orders):
     risky = group[group['Flagged']].sort_values('ExpectedSpend', ascending=False)
 
     col1, col2, col3 = st.columns(3)
-    col1.metric('Customers at risk', f'{len(risky):,}')
-    col2.metric('Expected spend at risk', f"£{risky['ExpectedSpend'].sum():,.0f}",
+    col1.metric('Customers at risk', f'{len(risky):,}', border=True)
+    col2.metric('Expected spend at risk', f"£{risky['ExpectedSpend'].sum():,.0f}", border=True,
                 help='What these customers would spend in 90 days at their usual rate')
-    col3.metric('Already gone quiet', f"{group['ChurnRisk'].isna().sum():,}",
+    col3.metric('Already gone quiet', f"{group['ChurnRisk'].isna().sum():,}", border=True,
                 help='No order since 1 March 2011, so no prediction was made')
 
     st.info('**How to use this list:** start at the top, where the most money is at stake. '
