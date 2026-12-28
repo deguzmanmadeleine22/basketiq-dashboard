@@ -16,33 +16,33 @@ SEGMENTS = {
 
 st.set_page_config(page_title='BasketIQ Customer Dashboard', page_icon='🛍️', layout='wide')
 
-st.markdown(f'''
+st.markdown('''
 <style>
-[data-testid="stMetric"] {{
-    background-color: {GOLD};
-    border: 3px solid {MAROON};
-}}
+[data-testid="stMetric"] {
+    background-color: #D4A017;
+    border: 3px solid #800000;
+}
 [data-testid="stMetricLabel"], [data-testid="stMetricLabel"] *,
-[data-testid="stMetricValue"], [data-testid="stMetricValue"] * {{
+[data-testid="stMetricValue"], [data-testid="stMetricValue"] * {
     font-weight: 700;
-}}
-[data-testid="stTable"] thead th, [data-testid="stTable"] thead th * {{
-    background-color: {MAROON};
+}
+[data-testid="stTable"] thead th, [data-testid="stTable"] thead th * {
+    background-color: #800000;
     color: #FFF7E6 !important;
     font-weight: 700;
     opacity: 1;
-}}
-[data-testid="stTable"] tbody th, [data-testid="stTable"] tbody th * {{
-    color: {MAROON} !important;
+}
+[data-testid="stTable"] tbody th, [data-testid="stTable"] tbody th * {
+    color: #800000 !important;
     font-weight: 700;
     opacity: 1;
-}}
-[data-testid="stAlertContainer"] {{
+}
+[data-testid="stAlertContainer"] {
     background-color: #F0D58A !important;
-}}
-[data-testid="stAlertContainer"] * {{
-    color: {MAROON} !important;
-}}
+}
+[data-testid="stAlertContainer"] * {
+    color: #800000 !important;
+}
 </style>
 ''', unsafe_allow_html=True)
 
