@@ -5,6 +5,7 @@ primaryColor = "#781027"
 backgroundColor = "#FFF8E7"
 secondaryBackgroundColor = "#FFEDB3"
 textColor = "#4D151E"
+borderColor = "#800000"
 
 [theme.sidebar]
 backgroundColor = "#4D151E"
